@@ -1,0 +1,573 @@
+# Korlie Limited - Official Website v2
+
+![Korlie Logo](images/favicons/Korlie_Lion_Clear.png)
+
+[![License](https://img.shields.io/badge/license-Proprietary-blue.svg)](LICENSE)
+[![Version](https://img.shields.io/badge/version-2.0-green.svg)](package.json)
+
+## 📋 Table of Contents
+
+- [Overview](#overview)
+- [Features](#features)
+- [Project Structure](#project-structure)
+- [Pages](#pages)
+- [Design System](#design-system)
+- [Technologies Used](#technologies-used)
+- [Getting Started](#getting-started)
+- [Development](#development)
+- [Browser Support](#browser-support)
+- [Performance](#performance)
+- [Contributing](#contributing)
+- [License](#license)
+- [Contact](#contact)
+
+## 🌍 Overview
+
+**Korlie Limited** is a Sierra Leone-based technology company founded in 2020 with a vision to use technology to enhance lives and livelihoods. This repository contains the official corporate website (Version 2) showcasing our services, products, team, and mission.
+
+### Mission
+Use technology to solve real-life challenges for a better living experience, bringing opportunity closer to every citizen of the world.
+
+### Vision
+Enhance the lives and livelihoods of people in ways that bring opportunity to every citizen of the world.
+
+## ✨ Features
+
+### 🎨 Design & User Experience
+- **Modern UI/UX**: Clean, professional design with subtle blue accents on black and white theme
+- **Responsive Design**: Fully optimized for desktop, tablet, and mobile devices
+- **Smooth Animations**: Professional animations and transitions throughout
+- **Interactive Elements**: Hover effects, micro-animations, and dynamic backgrounds
+- **Accessibility**: WCAG AA compliant with proper contrast ratios and semantic HTML
+
+### 🚀 Technical Features
+- **Fast Loading**: Optimized assets and minimal dependencies
+- **Cross-Browser Compatible**: Works on all modern browsers
+- **SEO Optimized**: Proper meta tags, semantic HTML, and structured data
+- **No Framework Dependencies**: Pure HTML, CSS, and vanilla JavaScript
+- **Modular CSS**: Organized stylesheet architecture for easy maintenance
+- **Progressive Enhancement**: Core functionality works without JavaScript
+
+### 🎭 Visual Effects
+- **Hero Animations**: Floating logos and gradient text effects
+- **Background Animations**: Moving particles and bubbles on various pages
+- **Card Animations**: Hover lifts, rotations, and transformations
+- **Scroll Animations**: AOS (Animate On Scroll) library integration
+- **Smooth Transitions**: CSS transitions for all interactive elements
+
+## 📁 Project Structure
+
+```
+1korlie/
+├── index.html                  # Homepage
+├── about.html                  # About Us page
+├── services.html               # Services overview
+├── team.html                   # Team members
+├── careers.html                # Career opportunities
+├── contact.html                # Contact form
+├── solutions.html              # Solutions offered
+├── resources.html              # Resources and documentation
+├── legal.html                  # Legal information hub
+├── privacy.html                # Privacy policy
+├── terms.html                  # Terms of service
+├── cookies.html                # Cookie policy
+├── compliance.html             # Compliance information
+├── plus232.html                # Plus 232 project
+├── dashboard.html              # Dashboard interface
+│
+├── css/                        # Stylesheets
+│   ├── style.css              # Global styles
+│   ├── animations.css         # Global animations
+│   ├── KORLIE_COLOR_REFERENCE.css  # Brand color guide
+│   ├── hero-new.css           # Hero section styles
+│   ├── hero-animations.css    # Hero animations
+│   ├── about.css              # About page styles
+│   ├── services.css           # Services page styles
+│   ├── services-hero.css      # Services hero section
+│   ├── detailed-services.css  # Detailed services layout
+│   ├── careers.css            # Careers page styles
+│   ├── careers-animations.css # Careers animations
+│   ├── contact.css            # Contact page styles
+│   ├── contact-animations.css # Contact animations
+│   ├── team.css               # Team page styles
+│   ├── solutions.css          # Solutions page styles
+│   ├── resources.css          # Resources page styles
+│   ├── legal.css              # Legal pages styles
+│   ├── legal-animations.css   # Legal page animations
+│   ├── home-services.css      # Homepage services section
+│   ├── features-hero.css      # Features hero section
+│   ├── footer-new.css         # Footer styles
+│   ├── footer-professional.css # Professional footer variant
+│   ├── bubbles.css            # Bubble animations
+│   ├── body-animation.css     # Body background animations
+│   ├── digital-abstract-bg.css # Abstract background
+│   ├── global-map-animation.css # Map animations
+│   ├── loading-screen.css     # Loading screen
+│   ├── plus232.css            # Plus 232 project styles
+│   ├── image-placeholder.css  # Image placeholder styles
+│   └── responsive.css         # Responsive breakpoints
+│
+├── js/                         # JavaScript files
+│   ├── main.js                # Main JavaScript functionality
+│   ├── about.js               # About page interactions
+│   ├── services.js            # Services page functionality
+│   ├── careers.js             # Careers page logic
+│   ├── contact.js             # Contact form handling
+│   ├── team.js                # Team page interactions
+│   ├── solutions.js           # Solutions page logic
+│   ├── resources.js           # Resources page functionality
+│   ├── legal.js               # Legal pages functionality
+│   ├── hero.js                # Hero section animations
+│   ├── index-interactive.js   # Homepage interactions
+│   ├── pricing.js             # Pricing calculations
+│   ├── body-background-animation.js # Background animations
+│   ├── global-map-animation.js # Map animation logic
+│   ├── loading-screen.js      # Loading screen handler
+│   └── image-placeholder.js   # Image placeholder handler
+│
+├── images/                     # Image assets
+│   ├── favicons/              # Favicons and logos
+│   │   ├── Korlie_Lion_Clear.png
+│   │   └── ...
+│   ├── resources/             # Brand resources
+│   │   ├── Korlie_Transparent_Logo.png
+│   │   └── ...
+│   ├── backgrounds/           # Background images
+│   ├── team/                  # Team member photos
+│   ├── shapes/                # SVG shapes and decorative elements
+│   └── placeholders/          # Placeholder images
+│
+├── CHECKLIST.html             # Development checklist
+├── COPY_PASTE_SNIPPETS.html   # Code snippets reference
+├── image-placeholder-examples.html # Image placeholder examples
+├── loading-component.html     # Loading component demo
+├── loading-screen.html        # Loading screen demo
+├── test.html                  # Testing page
+├── .gitignore                 # Git ignore rules
+└── README.md                  # This file
+```
+
+## 📄 Pages
+
+### 🏠 Homepage (`index.html`)
+The main landing page featuring:
+- **Hero Section**: Dynamic hero with Korlie logo and animated background
+- **Service Cards**: Three main services (IT Consulting, Software Dev, Payment Services)
+- **Call-to-Action**: Prominent CTA to explore services
+- **Secondary Services**: IT Management, Cyber Security, FinTech
+
+**Key Sections**:
+- Navigation bar with dropdown menus
+- Hero with gradient text and floating logo
+- Services showcase with modern card design
+- Footer with social links and site navigation
+
+### 👥 About Us (`about.html`)
+Comprehensive company information including:
+- **Hero Section**: Rotating logo with company statistics
+- **Mission & Vision**: Core company values and goals
+- **Service Categories**: Visual showcase of service offerings
+- **Company Values**: 5 core values with custom SVG icons
+- **Journey Timeline**: Company milestones from 2020 to present
+- **Team Culture**: Innovation, collaboration, continuous learning
+- **Strategic Priorities**: Four key strategic focuses
+
+**Statistics**:
+- 4+ Years Experience
+- 50+ Team Members
+- 100K+ Active Users
+
+### 🛠️ Services (`services.html`)
+Detailed service offerings:
+- **Hero Section**: Professional hero with background image
+- **Main Services**: IT Consulting, Software Development, Payment Services
+- **Extended Services**: Additional IT solutions
+- **CTA Section**: Business growth call-to-action with statistics
+- **Additional Services**: IT Management, Cyber Security, FinTech
+
+**Service Categories**:
+1. IT Consulting Services
+2. Software Development Services
+3. Payment Service Provision
+4. IT Management & Consulting
+5. Cyber Security Solutions
+6. FinTech Platforms
+
+### 👨‍💻 Team (`team.html`)
+Team member showcase with:
+- Professional team member cards
+- Large circular photos
+- Side-by-side layout
+- Background animations
+- Team member roles and descriptions
+
+### 💼 Careers (`careers.html`)
+Career opportunities page featuring:
+- Job listings and opportunities
+- Company culture showcase
+- Application process information
+- Background animations
+- Modern hero section with background image
+
+### 📞 Contact (`contact.html`)
+Contact form and information:
+- Contact form with validation
+- Office location information
+- Social media links
+- Interactive animations
+- Email and phone contact details
+
+### 🎯 Solutions (`solutions.html`)
+Technology solutions offered:
+- TenkiPay integration
+- Plus 232 platform
+- Custom solutions
+- API marketplace
+- Enterprise services
+
+### 📚 Resources (`resources.html`)
+Documentation and resources:
+- API documentation links
+- Developer resources
+- Support materials
+- Knowledge base
+
+### ⚖️ Legal Pages
+- **`legal.html`**: Legal information hub with sections for all legal documents
+- **`privacy.html`**: Privacy policy
+- **`terms.html`**: Terms of service
+- **`cookies.html`**: Cookie policy
+- **`compliance.html`**: Compliance information
+
+### 🚀 Projects
+- **Plus 232**: Location and mapping services project
+- **TenkiPay**: Payment platform (external link to https://tenkipay.com)
+
+## 🎨 Design System
+
+### Color Palette
+
+The Korlie brand uses a clean, minimal color scheme focused on **black, white, and subtle blue highlights**.
+
+#### Primary Colors
+```css
+--primary: #0066FF;           /* Main blue - use sparingly for CTAs */
+--primary-dark: #0052CC;      /* Hover states */
+--primary-light: #3385FF;     /* Subtle accents */
+--black: #000000;             /* Headings, main text */
+--white: #FFFFFF;             /* Backgrounds, light text */
+```
+
+#### Gray Scale
+```css
+--gray-50: #f9fafb;           /* Lightest - subtle backgrounds */
+--gray-100: #f3f4f6;          /* Card backgrounds */
+--gray-200: #e5e7eb;          /* Borders */
+--gray-300: #d1d5db;          /* Disabled states */
+--gray-400: #9ca3af;          /* Placeholder text */
+--gray-500: #6b7280;          /* Secondary text */
+--gray-600: #4b5563;          /* Body text */
+--gray-700: #374151;          /* Emphasis text */
+--gray-800: #1f2937;          /* Headings */
+--gray-900: #111827;          /* Strong emphasis */
+```
+
+#### Supporting Colors
+```css
+--bg-light-gray: #FAFAFA;     /* Very subtle background */
+--bg-medium-gray: #F5F5F5;    /* Section backgrounds */
+--blue-tint-light: #E6F0FF;   /* Badge backgrounds */
+--blue-tint-medium: #CCE0FF;  /* Subtle highlights */
+```
+
+### Typography
+
+**Primary Font**: [Inter](https://fonts.google.com/specimen/Inter)
+- Weights: 300 (Light), 400 (Regular), 500 (Medium), 600 (Semi-Bold), 700 (Bold), 800 (Extra-Bold)
+
+**Icon Font**: [Font Awesome 6.4.0](https://fontawesome.com/)
+
+### Component Guidelines
+
+#### Buttons
+```css
+/* Primary CTA */
+background: var(--primary);
+color: var(--white);
+
+/* Secondary */
+background: var(--gray-100);
+color: var(--gray-900);
+
+/* Hover States */
+primary:hover → var(--primary-dark)
+secondary:hover → var(--gray-200)
+```
+
+#### Cards
+```css
+background: var(--white);
+border: 1px solid var(--gray-200);
+box-shadow: subtle shadow;
+```
+
+#### Links
+```css
+default: var(--gray-700)
+hover: var(--primary)
+active: var(--primary-dark)
+```
+
+### Animations
+
+#### Global Animations (`animations.css`)
+- Fade in/out effects
+- Slide up/down/left/right
+- Scale animations
+- Rotation effects
+- Reveal animations
+
+#### Specialized Animations
+- **Hero Animations**: Floating logo, gradient pulses
+- **Bubble Animations**: Moving background particles
+- **Card Animations**: Hover lifts and rotations
+- **Background Animations**: Abstract moving patterns
+- **Loading Animations**: Spinner and progress indicators
+
+### Accessibility
+
+✅ **WCAG AA Compliant** contrast ratios:
+- Blue (#0066FF) on White: 4.54:1 ✓
+- White on Black: 21:1 ✓
+- Gray-700 on White: 8.59:1 ✓
+- Gray-600 on White: 7.07:1 ✓
+
+✅ **Semantic HTML**: Proper heading hierarchy, ARIA labels
+✅ **Keyboard Navigation**: All interactive elements accessible via keyboard
+✅ **Screen Reader Support**: Descriptive alt text and labels
+
+## 🔧 Technologies Used
+
+### Frontend
+- **HTML5**: Semantic markup
+- **CSS3**: Modern styling with animations
+- **JavaScript (Vanilla)**: No framework dependencies
+
+### Libraries
+- [AOS (Animate On Scroll)](https://michalsnik.github.io/aos/) v2.3.1
+- [Font Awesome](https://fontawesome.com/) v6.4.0
+- [Google Fonts](https://fonts.google.com/) - Inter font family
+
+### Tools
+- Git for version control
+- Modern text editor (VS Code recommended)
+
+## 🚀 Getting Started
+
+### Prerequisites
+- Modern web browser (Chrome, Firefox, Safari, Edge)
+- Text editor for modifications
+- Basic knowledge of HTML/CSS/JS (for development)
+
+### Installation
+
+1. **Clone the repository**
+```bash
+git clone https://github.com/Korlie-Technologies/korlie-website-v2.git
+cd korlie-website-v2
+```
+
+2. **Open in browser**
+```bash
+# Simply open index.html in your browser
+# Or use a local development server
+```
+
+3. **Using a local server** (recommended)
+```bash
+# Python 3
+python3 -m http.server 8000
+
+# Python 2
+python -m SimpleHTTPServer 8000
+
+# Node.js (with npx)
+npx http-server
+
+# Then visit: http://localhost:8000
+```
+
+## 💻 Development
+
+### File Organization
+
+- **HTML Files**: Root directory
+- **Stylesheets**: `/css` directory
+- **Scripts**: `/js` directory
+- **Assets**: `/images` directory
+
+### Adding New Pages
+
+1. Create new HTML file in root directory
+2. Copy structure from existing page
+3. Update navigation in all pages
+4. Create corresponding CSS file in `/css`
+5. Create corresponding JS file in `/js` (if needed)
+6. Update footer links
+
+### Modifying Styles
+
+1. Check `KORLIE_COLOR_REFERENCE.css` for brand colors
+2. Edit page-specific CSS in `/css`
+3. Use CSS custom properties for consistency
+4. Maintain responsive design principles
+
+### JavaScript Guidelines
+
+- Use vanilla JavaScript
+- Keep functions modular
+- Comment complex logic
+- Handle errors gracefully
+- Test across browsers
+
+### Best Practices
+
+1. **Maintain Consistency**: Follow existing patterns
+2. **Test Responsively**: Check all screen sizes
+3. **Optimize Images**: Compress before adding
+4. **Comment Code**: Explain complex sections
+5. **Use Git**: Commit frequently with clear messages
+
+## 🌐 Browser Support
+
+| Browser | Version |
+|---------|---------|
+| Chrome | Latest 2 versions |
+| Firefox | Latest 2 versions |
+| Safari | Latest 2 versions |
+| Edge | Latest 2 versions |
+| Mobile Safari | iOS 12+ |
+| Chrome Mobile | Latest |
+
+## ⚡ Performance
+
+### Optimization Techniques
+- **Lazy Loading**: Images load as needed
+- **Minification**: CSS/JS minified in production
+- **Caching**: Proper cache headers
+- **CDN**: Font Awesome and AOS from CDN
+- **Compression**: Images optimized for web
+
+### Performance Metrics
+- First Contentful Paint: < 1.5s
+- Time to Interactive: < 3s
+- Lighthouse Score: 90+
+
+## 🤝 Contributing
+
+### Internal Team Guidelines
+
+1. **Create a branch** for your feature
+```bash
+git checkout -b feature/your-feature-name
+```
+
+2. **Make changes** and test thoroughly
+
+3. **Commit** with descriptive messages
+```bash
+git commit -m "Add: Brief description of changes"
+```
+
+4. **Push** to GitHub
+```bash
+git push origin feature/your-feature-name
+```
+
+5. **Create Pull Request** for review
+
+### Code Review Process
+- All changes reviewed by lead developer
+- Test on multiple browsers before merge
+- Update documentation as needed
+
+## 📜 License
+
+**Proprietary and Confidential**
+
+Copyright © 2025 Korlie Limited. All rights reserved.
+
+This website and its contents are proprietary to Korlie Limited. Unauthorized copying, distribution, or modification is strictly prohibited.
+
+## 📞 Contact
+
+**Korlie Limited**
+- **Website**: [https://korlie.com](https://korlie.com)
+- **Email**: info@korlie.com
+- **Location**: Sierra Leone
+- **Founded**: 2020
+
+### Social Media
+- Twitter: [@KorlieTech](#)
+- LinkedIn: [Korlie Limited](#)
+- Facebook: [Korlie](#)
+- Instagram: [@korlie](#)
+
+### Support
+For technical support or inquiries about this website:
+- Create an issue in the repository
+- Contact the development team
+- Email: info@korlie.com
+
+---
+
+## 📝 Additional Documentation
+
+### Project Resources
+- **Color Guide**: See `css/KORLIE_COLOR_REFERENCE.css`
+- **Code Snippets**: See `COPY_PASTE_SNIPPETS.html`
+- **Development Checklist**: See `CHECKLIST.html`
+- **Testing Page**: See `test.html`
+
+### Key Products
+
+#### TenkiPay
+Secure payment and wallet system for businesses across Africa.
+- **Website**: [https://tenkipay.com](https://tenkipay.com)
+- **Features**: Payment gateway, mobile money integration, wallet system
+
+#### Plus 232
+Location and mapping services for Sierra Leone.
+- **Page**: `plus232.html`
+- **Features**: Address verification, location services
+
+### Core Values
+
+1. **Ingenuousness**: Genuine, authentic, transparent
+2. **Continuous Improvement**: Never complacent, always evolving
+3. **Robust Work Ethic**: Quality, discipline, accountability
+4. **Investing in Local Talent**: Nurturing African talent
+5. **Building Profitable Ecosystem**: Sustainable growth
+
+### Strategic Priorities
+
+1. Build the largest and most valuable platforms
+2. Drive industry-leading connectivity operations
+3. Create shared value
+4. Accelerate portfolio transformation
+
+---
+
+**Built with ❤️ by Korlie Limited**
+
+*Transforming Africa through innovative technology solutions.*
+
+Last Updated: November 2025
+Version: 2.0
+
+
+
+
+
+
+the above is my website document but i have not build now i want an ai agent to do so how can i tell an ai agent to build a professional, detailed and a nice looking website exactly looking at the content of the information with professional animation and down images to match the website and the apply image motion flow and apply professional backgrond animation for each page and the navbar must have drop down
