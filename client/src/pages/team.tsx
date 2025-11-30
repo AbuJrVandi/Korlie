@@ -3,6 +3,7 @@ import { Linkedin, Twitter, Mail } from "lucide-react";
 import member1 from "@assets/generated_images/professional_headshot_of_diverse_african_tech_male_executive.png";
 import member2 from "@assets/generated_images/professional_headshot_of_diverse_african_tech_female_executive.png";
 import member3 from "@assets/generated_images/professional_headshot_of_diverse_african_male_developer.png";
+import { ParticlesBackground } from "@/components/ui/animated-backgrounds";
 
 export default function Team() {
   const team = [
@@ -27,7 +28,6 @@ export default function Team() {
       bio: "Full-stack architect passionate about building scalable and secure software systems.",
       social: { linkedin: "#", twitter: "#" }
     },
-    // Adding some placeholders to fill the grid
     {
       name: "Fatima Sesay",
       role: "Product Manager",
@@ -54,31 +54,45 @@ export default function Team() {
   return (
     <div className="min-h-screen pt-20">
       {/* Hero */}
-      <section className="bg-gray-900 text-white py-20 relative overflow-hidden">
+      <section className="bg-gray-900 text-white py-32 relative overflow-hidden">
+         <ParticlesBackground />
          <div className="absolute inset-0 bg-[url('https://www.transparenttextures.com/patterns/hexellence.png')] opacity-10"></div>
         <div className="container mx-auto px-4 md:px-6 text-center relative z-10">
-          <h1 className="text-4xl md:text-6xl font-bold mb-6">Meet Our Team</h1>
-          <p className="text-xl text-gray-300 max-w-2xl mx-auto">
+          <motion.h1 
+            className="text-5xl md:text-7xl font-bold mb-8"
+            initial={{ opacity: 0, y: -20 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.8 }}
+          >
+            Meet Our Team
+          </motion.h1>
+          <motion.p 
+            className="text-xl md:text-2xl text-gray-300 max-w-3xl mx-auto leading-relaxed"
+            initial={{ opacity: 0, y: 20 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ delay: 0.2, duration: 0.8 }}
+          >
             The passionate individuals behind Korlie's innovation and success. We are a diverse group of thinkers, makers, and problem solvers.
-          </p>
+          </motion.p>
         </div>
       </section>
 
       {/* Team Grid */}
-      <section className="py-24 bg-white">
+      <section className="py-32 bg-white">
         <div className="container mx-auto px-4 md:px-6">
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-12">
             {team.map((member, idx) => (
               <motion.div
                 key={idx}
-                initial={{ opacity: 0, y: 20 }}
+                initial={{ opacity: 0, y: 30 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ delay: idx * 0.1 }}
-                className="group text-center"
+                whileHover={{ y: -10 }}
+                className="group text-center p-8 rounded-3xl hover:bg-gray-50 transition-colors"
               >
-                <div className="relative w-48 h-48 mx-auto mb-6">
-                  <div className="absolute inset-0 rounded-full bg-blue-100 scale-95 group-hover:scale-110 transition-transform duration-500"></div>
+                <div className="relative w-56 h-56 mx-auto mb-8">
+                  <div className="absolute inset-0 rounded-full bg-gradient-to-tr from-blue-500 to-cyan-400 opacity-0 group-hover:opacity-20 scale-90 group-hover:scale-110 transition-all duration-500 blur-xl"></div>
                   <img 
                     src={member.image} 
                     alt={member.name} 
@@ -86,19 +100,19 @@ export default function Team() {
                   />
                 </div>
                 
-                <h3 className="text-2xl font-bold text-gray-900 mb-1">{member.name}</h3>
-                <p className="text-primary font-medium mb-4">{member.role}</p>
-                <p className="text-gray-600 mb-6 max-w-sm mx-auto">{member.bio}</p>
+                <h3 className="text-2xl font-bold text-gray-900 mb-2">{member.name}</h3>
+                <p className="text-primary font-medium mb-6 text-lg">{member.role}</p>
+                <p className="text-gray-600 mb-8 max-w-sm mx-auto leading-relaxed">{member.bio}</p>
                 
-                <div className="flex justify-center gap-4">
+                <div className="flex justify-center gap-6">
                   {member.social.linkedin && (
-                    <a href={member.social.linkedin} className="text-gray-400 hover:text-primary transition-colors">
-                      <Linkedin size={20} />
+                    <a href={member.social.linkedin} className="text-gray-400 hover:text-primary transition-colors hover:scale-110 transform">
+                      <Linkedin size={24} />
                     </a>
                   )}
                   {member.social.twitter && (
-                    <a href={member.social.twitter} className="text-gray-400 hover:text-primary transition-colors">
-                      <Twitter size={20} />
+                    <a href={member.social.twitter} className="text-gray-400 hover:text-primary transition-colors hover:scale-110 transform">
+                      <Twitter size={24} />
                     </a>
                   )}
                 </div>

@@ -1,5 +1,6 @@
 import { motion } from "framer-motion";
 import { Code, CreditCard, Shield, Server, BarChart, Smartphone, Check } from "lucide-react";
+import { GridBackground } from "@/components/ui/animated-backgrounds";
 
 export default function Services() {
   const services = [
@@ -56,42 +57,61 @@ export default function Services() {
   return (
     <div className="min-h-screen pt-20">
       {/* Hero */}
-      <section className="bg-gray-900 text-white py-20">
-        <div className="container mx-auto px-4 md:px-6 text-center">
-          <h1 className="text-4xl md:text-6xl font-bold mb-6">Our Services</h1>
-          <p className="text-xl text-gray-300 max-w-2xl mx-auto">
+      <section className="bg-gray-900 text-white py-32 relative overflow-hidden">
+        <GridBackground />
+        <div className="absolute inset-0 bg-gradient-to-b from-transparent to-gray-900/80"></div>
+        <div className="container mx-auto px-4 md:px-6 text-center relative z-10">
+          <motion.h1 
+            className="text-5xl md:text-7xl font-bold mb-8"
+            initial={{ opacity: 0, scale: 0.9 }}
+            animate={{ opacity: 1, scale: 1 }}
+            transition={{ duration: 0.8 }}
+          >
+            Our Services
+          </motion.h1>
+          <motion.p 
+            className="text-xl md:text-2xl text-gray-300 max-w-3xl mx-auto leading-relaxed"
+            initial={{ opacity: 0, y: 20 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ delay: 0.2, duration: 0.8 }}
+          >
             We offer a comprehensive range of technology solutions designed to help your business thrive in the digital age.
-          </p>
+          </motion.p>
         </div>
       </section>
 
       {/* Services Grid */}
-      <section className="py-24 bg-white">
+      <section className="py-32 bg-white relative">
         <div className="container mx-auto px-4 md:px-6">
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
             {services.map((service, idx) => (
               <motion.div
                 key={service.id}
-                initial={{ opacity: 0, y: 20 }}
+                initial={{ opacity: 0, y: 30 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ delay: idx * 0.1 }}
-                className="flex flex-col h-full p-8 rounded-2xl bg-white border border-gray-100 shadow-lg hover:shadow-xl hover:shadow-blue-500/5 transition-all group hover:-translate-y-1"
+                whileHover={{ y: -10 }}
+                className="flex flex-col h-full p-10 rounded-[2rem] bg-white border border-gray-100 shadow-xl shadow-gray-100/50 hover:shadow-2xl hover:shadow-blue-500/10 transition-all group"
               >
-                <div className={`w-16 h-16 rounded-2xl ${service.color} flex items-center justify-center mb-6 group-hover:scale-110 transition-transform`}>
+                <div className={`w-20 h-20 rounded-2xl ${service.color} flex items-center justify-center mb-8 group-hover:scale-110 group-hover:rotate-3 transition-all duration-300 shadow-sm`}>
                   {service.icon}
                 </div>
-                <h3 className="text-2xl font-bold text-gray-900 mb-4">{service.title}</h3>
-                <p className="text-gray-600 mb-8 flex-grow">{service.desc}</p>
+                <h3 className="text-2xl font-bold text-gray-900 mb-6">{service.title}</h3>
+                <p className="text-gray-600 mb-8 flex-grow text-lg leading-relaxed">{service.desc}</p>
                 
-                <ul className="space-y-3 mt-auto">
-                  {service.features.map((feature, fIdx) => (
-                    <li key={fIdx} className="flex items-start gap-3 text-sm text-gray-700">
-                      <Check size={18} className="text-primary mt-0.5 shrink-0" />
-                      <span>{feature}</span>
-                    </li>
-                  ))}
-                </ul>
+                <div className="pt-8 border-t border-gray-50">
+                  <ul className="space-y-4 mt-auto">
+                    {service.features.map((feature, fIdx) => (
+                      <li key={fIdx} className="flex items-start gap-3 text-gray-700">
+                        <div className="w-5 h-5 rounded-full bg-blue-100 flex items-center justify-center shrink-0 mt-0.5">
+                          <Check size={12} className="text-primary" />
+                        </div>
+                        <span className="font-medium">{feature}</span>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
               </motion.div>
             ))}
           </div>
@@ -99,15 +119,20 @@ export default function Services() {
       </section>
 
       {/* CTA */}
-      <section className="py-20 bg-gray-50">
-        <div className="container mx-auto px-4 md:px-6 text-center">
-          <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-6">Need a Custom Solution?</h2>
-          <p className="text-lg text-gray-600 max-w-2xl mx-auto mb-10">
-            We understand that every business is unique. Contact us to discuss your specific requirements and how we can help.
-          </p>
-          <a href="/contact" className="inline-flex items-center justify-center bg-primary hover:bg-blue-700 text-white px-8 py-4 rounded-full text-lg font-medium transition-all shadow-lg hover:shadow-xl">
-            Talk to an Expert
-          </a>
+      <section className="py-32 bg-gray-50">
+        <div className="container mx-auto px-4 md:px-6">
+          <div className="bg-white rounded-[3rem] p-12 md:p-24 shadow-2xl border border-gray-100 text-center relative overflow-hidden">
+            <div className="absolute inset-0 bg-[url('https://www.transparenttextures.com/patterns/diagmonds-light.png')] opacity-50"></div>
+            <div className="relative z-10 max-w-3xl mx-auto">
+              <h2 className="text-4xl md:text-5xl font-bold text-gray-900 mb-8">Need a Custom Solution?</h2>
+              <p className="text-xl text-gray-600 mb-12 leading-relaxed">
+                We understand that every business is unique. Contact us to discuss your specific requirements and how we can help.
+              </p>
+              <a href="/contact" className="inline-flex items-center justify-center bg-primary hover:bg-blue-700 text-white px-12 py-5 rounded-full text-lg font-bold transition-all shadow-xl hover:shadow-2xl hover:-translate-y-1">
+                Talk to an Expert
+              </a>
+            </div>
+          </div>
         </div>
       </section>
     </div>

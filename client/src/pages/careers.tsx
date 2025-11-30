@@ -2,6 +2,8 @@ import { motion } from "framer-motion";
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
 import { Button } from "@/components/ui/button";
 import { Briefcase, MapPin, Clock } from "lucide-react";
+import { MotionImage } from "@/components/ui/motion-image";
+import { GeometricBackground } from "@/components/ui/animated-backgrounds";
 
 export default function Careers() {
   const jobs = [
@@ -37,21 +39,39 @@ export default function Careers() {
   return (
     <div className="min-h-screen pt-20">
       {/* Hero */}
-      <section className="bg-gray-900 text-white py-20">
-        <div className="container mx-auto px-4 md:px-6 text-center">
-          <h1 className="text-4xl md:text-6xl font-bold mb-6">Join Our Team</h1>
-          <p className="text-xl text-gray-300 max-w-2xl mx-auto">
+      <section className="bg-gray-900 text-white py-32 relative overflow-hidden">
+        <GeometricBackground />
+        <div className="absolute inset-0 bg-gradient-to-b from-transparent to-gray-900/80"></div>
+        <div className="container mx-auto px-4 md:px-6 text-center relative z-10">
+          <motion.h1 
+            className="text-5xl md:text-7xl font-bold mb-8"
+            initial={{ opacity: 0, y: -20 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.8 }}
+          >
+            Join Our Team
+          </motion.h1>
+          <motion.p 
+            className="text-xl md:text-2xl text-gray-300 max-w-3xl mx-auto leading-relaxed"
+            initial={{ opacity: 0, y: 20 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ delay: 0.2, duration: 0.8 }}
+          >
             Build the future of technology in Africa with us. We're looking for passionate individuals to help us make a difference.
-          </p>
+          </motion.p>
         </div>
       </section>
 
       {/* Culture */}
-      <section className="py-20 bg-white">
+      <section className="py-32 bg-white">
          <div className="container mx-auto px-4 md:px-6">
-           <div className="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
-             <div>
-               <h2 className="text-3xl font-bold mb-6 text-gray-900">Why Work at Korlie?</h2>
+           <div className="grid grid-cols-1 md:grid-cols-2 gap-20 items-center">
+             <motion.div
+               initial={{ opacity: 0, x: -30 }}
+               whileInView={{ opacity: 1, x: 0 }}
+               viewport={{ once: true }}
+             >
+               <h2 className="text-4xl md:text-5xl font-bold mb-8 text-gray-900">Why Work at Korlie?</h2>
                <ul className="space-y-6">
                  {[
                    "Continuous Learning & Development",
@@ -60,62 +80,84 @@ export default function Careers() {
                    "Impactful Work That Matters",
                    "Flexible Work Arrangements"
                  ].map((item, i) => (
-                   <li key={i} className="flex items-center gap-3 text-lg text-gray-700">
-                     <div className="w-2 h-2 rounded-full bg-primary"></div>
+                   <li key={i} className="flex items-center gap-4 text-xl text-gray-700">
+                     <div className="w-3 h-3 rounded-full bg-primary shrink-0"></div>
                      {item}
                    </li>
                  ))}
                </ul>
-             </div>
+             </motion.div>
              <div className="relative">
-               <div className="absolute inset-0 bg-primary/10 rounded-2xl transform translate-x-4 translate-y-4"></div>
-               <img 
-                src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?ixlib=rb-4.0.3&auto=format&fit=crop&w=1471&q=80" 
-                alt="Office Culture" 
-                className="rounded-2xl shadow-lg relative z-10"
+               <motion.div 
+                 className="absolute inset-0 bg-primary/10 rounded-[2rem] transform translate-x-8 translate-y-8"
+                 initial={{ opacity: 0 }}
+                 whileInView={{ opacity: 1 }}
+                 viewport={{ once: true }}
                />
+               <motion.div 
+                 className="relative z-10 rounded-[2rem] overflow-hidden shadow-2xl"
+                 initial={{ opacity: 0, y: 50 }}
+                 whileInView={{ opacity: 1, y: 0 }}
+                 viewport={{ once: true }}
+                 transition={{ duration: 0.8 }}
+               >
+                 <MotionImage 
+                  src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?ixlib=rb-4.0.3&auto=format&fit=crop&w=1471&q=80" 
+                  alt="Office Culture" 
+                  className="w-full h-[500px] object-cover"
+                  enableParallax={true}
+                 />
+               </motion.div>
              </div>
            </div>
          </div>
       </section>
 
       {/* Open Positions */}
-      <section className="py-24 bg-gray-50">
+      <section className="py-32 bg-gray-50">
         <div className="container mx-auto px-4 md:px-6">
-          <div className="text-center mb-12">
-            <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">Open Positions</h2>
-            <p className="text-gray-600">Find your next role at Korlie.</p>
+          <div className="text-center mb-16">
+            <h2 className="text-4xl md:text-5xl font-bold text-gray-900 mb-6">Open Positions</h2>
+            <p className="text-xl text-gray-600">Find your next role at Korlie.</p>
           </div>
 
-          <div className="max-w-3xl mx-auto">
-            <Accordion type="single" collapsible className="w-full space-y-4">
-              {jobs.map((job) => (
-                <AccordionItem key={job.id} value={job.id} className="bg-white border border-gray-200 rounded-xl px-6 shadow-sm">
-                  <AccordionTrigger className="hover:no-underline py-6">
-                    <div className="flex flex-col md:flex-row md:items-center w-full text-left gap-4">
-                      <div className="flex-grow">
-                        <h3 className="text-xl font-bold text-gray-900">{job.title}</h3>
-                        <div className="flex flex-wrap gap-4 mt-2 text-sm text-gray-500">
-                          <span className="flex items-center gap-1"><Briefcase size={14} /> {job.department}</span>
-                          <span className="flex items-center gap-1"><MapPin size={14} /> {job.location}</span>
-                          <span className="flex items-center gap-1"><Clock size={14} /> {job.type}</span>
+          <div className="max-w-4xl mx-auto">
+            <Accordion type="single" collapsible className="w-full space-y-6">
+              {jobs.map((job, idx) => (
+                <motion.div
+                  key={job.id}
+                  initial={{ opacity: 0, y: 20 }}
+                  whileInView={{ opacity: 1, y: 0 }}
+                  viewport={{ once: true }}
+                  transition={{ delay: idx * 0.1 }}
+                >
+                  <AccordionItem value={job.id} className="bg-white border border-gray-200 rounded-2xl px-8 shadow-sm hover:shadow-md transition-shadow overflow-hidden">
+                    <AccordionTrigger className="hover:no-underline py-8">
+                      <div className="flex flex-col md:flex-row md:items-center w-full text-left gap-6">
+                        <div className="flex-grow">
+                          <h3 className="text-2xl font-bold text-gray-900 mb-3">{job.title}</h3>
+                          <div className="flex flex-wrap gap-6 text-sm font-medium text-gray-500">
+                            <span className="flex items-center gap-2 px-3 py-1 bg-gray-50 rounded-full"><Briefcase size={16} className="text-primary" /> {job.department}</span>
+                            <span className="flex items-center gap-2 px-3 py-1 bg-gray-50 rounded-full"><MapPin size={16} className="text-primary" /> {job.location}</span>
+                            <span className="flex items-center gap-2 px-3 py-1 bg-gray-50 rounded-full"><Clock size={16} className="text-primary" /> {job.type}</span>
+                          </div>
                         </div>
                       </div>
-                    </div>
-                  </AccordionTrigger>
-                  <AccordionContent className="pb-6 pt-2 border-t border-gray-100 mt-2">
-                    <div className="prose prose-sm max-w-none text-gray-600">
-                      <p className="mb-4">{job.description}</p>
-                      <h4 className="font-bold text-gray-900 mb-2">Requirements:</h4>
-                      <ul className="list-disc pl-5 space-y-1 mb-6">
-                        {job.requirements.map((req, i) => (
-                          <li key={i}>{req}</li>
-                        ))}
-                      </ul>
-                      <Button className="bg-primary hover:bg-blue-700">Apply Now</Button>
-                    </div>
-                  </AccordionContent>
-                </AccordionItem>
+                    </AccordionTrigger>
+                    <AccordionContent className="pb-8 pt-4 border-t border-gray-100 mt-2">
+                      <div className="prose prose-lg max-w-none text-gray-600">
+                        <p className="mb-6 leading-relaxed">{job.description}</p>
+                        <h4 className="font-bold text-gray-900 mb-4">Requirements:</h4>
+                        <ul className="list-disc pl-5 space-y-2 mb-8">
+                          {job.requirements.map((req, i) => (
+                            <li key={i}>{req}</li>
+                          ))}
+                        </ul>
+                        <Button className="bg-primary hover:bg-blue-700 text-lg px-8 py-6 rounded-xl">Apply for this Role</Button>
+                      </div>
+                    </AccordionContent>
+                  </AccordionItem>
+                </motion.div>
               ))}
             </Accordion>
           </div>

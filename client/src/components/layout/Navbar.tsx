@@ -1,12 +1,16 @@
 import { Link, useLocation } from "wouter";
-import { useState, useEffect } from "react";
-import { Menu, X, ChevronDown } from "lucide-react";
+import { useState, useEffect, useRef } from "react";
+import { Menu, X, ChevronDown, Code, CreditCard, Shield, Users, BarChart, Server, Smartphone } from "lucide-react";
 import { motion, AnimatePresence } from "framer-motion";
 import logoImage from "@assets/generated_images/minimalist_blue_lion_head_logo_for_technology_company.png";
 
 export function Navbar() {
   const [isOpen, setIsOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
+  const [servicesOpen, setServicesOpen] = useState(false);
+  const [companyOpen, setCompanyOpen] = useState(false);
+  const servicesTimeoutRef = useRef<NodeJS.Timeout | null>(null);
+  const companyTimeoutRef = useRef<NodeJS.Timeout | null>(null);
   const [location] = useLocation();
 
   useEffect(() => {
@@ -17,50 +21,165 @@ export function Navbar() {
     return () => window.removeEventListener("scroll", handleScroll);
   }, []);
 
-  const navLinks = [
-    { name: "Home", href: "/" },
-    { name: "About", href: "/about" },
-    { name: "Services", href: "/services" },
-    { name: "Team", href: "/team" },
-    { name: "Careers", href: "/careers" },
-    { name: "Contact", href: "/contact" },
+  const handleServicesEnter = () => {
+    if (servicesTimeoutRef.current) clearTimeout(servicesTimeoutRef.current);
+    setServicesOpen(true);
+    setCompanyOpen(false);
+  };
+
+  const handleServicesLeave = () => {
+    servicesTimeoutRef.current = setTimeout(() => {
+      setServicesOpen(false);
+    }, 150);
+  };
+
+  const handleCompanyEnter = () => {
+    if (companyTimeoutRef.current) clearTimeout(companyTimeoutRef.current);
+    setCompanyOpen(true);
+    setServicesOpen(false);
+  };
+
+  const handleCompanyLeave = () => {
+    companyTimeoutRef.current = setTimeout(() => {
+      setCompanyOpen(false);
+    }, 150);
+  };
+
+  const servicesList = [
+    { name: "Software Development", href: "/services", icon: <Code size={18} className="text-blue-600" />, desc: "Custom apps & platforms" },
+    { name: "Payment Services", href: "/services", icon: <CreditCard size={18} className="text-indigo-600" />, desc: "Secure transactions" },
+    { name: "IT Consulting", href: "/services", icon: <BarChart size={18} className="text-teal-600" />, desc: "Strategic guidance" },
+    { name: "Cyber Security", href: "/services", icon: <Shield size={18} className="text-red-600" />, desc: "Protection & compliance" },
+    { name: "FinTech Solutions", href: "/services", icon: <Smartphone size={18} className="text-orange-600" />, desc: "Financial technology" },
+    { name: "IT Management", href: "/services", icon: <Server size={18} className="text-purple-600" />, desc: "Infrastructure support" },
+  ];
+
+  const companyList = [
+    { name: "About Us", href: "/about", icon: <Users size={18} />, desc: "Our story & mission" },
+    { name: "Our Team", href: "/team", icon: <Users size={18} />, desc: "Meet the leadership" },
+    { name: "Careers", href: "/careers", icon: <Users size={18} />, desc: "Join Korlie" },
   ];
 
   return (
     <nav
       className={`fixed top-0 w-full z-50 transition-all duration-300 ${
-        scrolled ? "bg-white/90 backdrop-blur-md shadow-sm py-2" : "bg-transparent py-4"
+        scrolled || isOpen ? "bg-white/95 backdrop-blur-md shadow-md py-2" : "bg-transparent py-4"
       }`}
     >
-      <div className="container mx-auto px-4 md:px-6 flex items-center justify-between">
+      <div className="container mx-auto px-4 md:px-6 flex items-center justify-between relative">
         <Link href="/">
-          <a className="flex items-center gap-2 group">
+          <a className="flex items-center gap-2 group z-50 relative">
             <img 
               src={logoImage} 
               alt="Korlie Logo" 
               className="h-10 w-10 object-contain transition-transform group-hover:scale-105" 
             />
-            <span className={`text-xl font-bold tracking-tight ${scrolled ? "text-gray-900" : "text-gray-900"}`}>
+            <span className={`text-xl font-bold tracking-tight ${scrolled || isOpen ? "text-gray-900" : "text-gray-900"}`}>
               Korlie
             </span>
           </a>
         </Link>
 
         {/* Desktop Nav */}
-        <div className="hidden md:flex items-center gap-8">
-          {navLinks.map((link) => (
-            <Link key={link.name} href={link.href}>
-              <a
-                className={`text-sm font-medium transition-colors hover:text-primary ${
-                  location === link.href ? "text-primary font-semibold" : "text-gray-600"
-                }`}
-              >
-                {link.name}
-              </a>
-            </Link>
-          ))}
+        <div className="hidden md:flex items-center gap-1">
+          <Link href="/">
+            <a className={`px-4 py-2 text-sm font-medium rounded-full transition-colors hover:bg-gray-100 ${location === '/' ? 'text-primary bg-blue-50' : 'text-gray-700'}`}>
+              Home
+            </a>
+          </Link>
+
+          {/* Company Dropdown */}
+          <div 
+            className="relative"
+            onMouseEnter={handleCompanyEnter}
+            onMouseLeave={handleCompanyLeave}
+          >
+            <button className={`flex items-center gap-1 px-4 py-2 text-sm font-medium rounded-full transition-colors hover:bg-gray-100 ${companyOpen ? 'text-primary bg-blue-50' : 'text-gray-700'}`}>
+              Company <ChevronDown size={14} className={`transition-transform duration-200 ${companyOpen ? 'rotate-180' : ''}`} />
+            </button>
+            
+            <AnimatePresence>
+              {companyOpen && (
+                <motion.div
+                  initial={{ opacity: 0, y: 10, scale: 0.95 }}
+                  animate={{ opacity: 1, y: 0, scale: 1 }}
+                  exit={{ opacity: 0, y: 10, scale: 0.95 }}
+                  transition={{ duration: 0.2 }}
+                  className="absolute top-full left-0 mt-2 w-64 bg-white rounded-xl shadow-xl border border-gray-100 overflow-hidden p-2"
+                >
+                  {companyList.map((item) => (
+                    <Link key={item.name} href={item.href}>
+                      <a className="flex items-start gap-3 p-3 rounded-lg hover:bg-gray-50 transition-colors group">
+                        <div className="mt-0.5 text-gray-500 group-hover:text-primary transition-colors">
+                          {item.icon}
+                        </div>
+                        <div>
+                          <div className="text-sm font-semibold text-gray-900 group-hover:text-primary transition-colors">{item.name}</div>
+                          <div className="text-xs text-gray-500">{item.desc}</div>
+                        </div>
+                      </a>
+                    </Link>
+                  ))}
+                </motion.div>
+              )}
+            </AnimatePresence>
+          </div>
+
+          {/* Services Dropdown */}
+          <div 
+            className="relative"
+            onMouseEnter={handleServicesEnter}
+            onMouseLeave={handleServicesLeave}
+          >
+            <button className={`flex items-center gap-1 px-4 py-2 text-sm font-medium rounded-full transition-colors hover:bg-gray-100 ${servicesOpen ? 'text-primary bg-blue-50' : 'text-gray-700'}`}>
+              Services <ChevronDown size={14} className={`transition-transform duration-200 ${servicesOpen ? 'rotate-180' : ''}`} />
+            </button>
+            
+            <AnimatePresence>
+              {servicesOpen && (
+                <motion.div
+                  initial={{ opacity: 0, y: 10, scale: 0.95 }}
+                  animate={{ opacity: 1, y: 0, scale: 1 }}
+                  exit={{ opacity: 0, y: 10, scale: 0.95 }}
+                  transition={{ duration: 0.2 }}
+                  className="absolute top-full left-1/2 -translate-x-1/2 mt-2 w-[600px] bg-white rounded-2xl shadow-xl border border-gray-100 overflow-hidden p-6"
+                >
+                  <div className="grid grid-cols-2 gap-4">
+                    {servicesList.map((item) => (
+                      <Link key={item.name} href={item.href}>
+                        <a className="flex items-start gap-4 p-3 rounded-xl hover:bg-gray-50 transition-colors group">
+                          <div className="mt-1 p-2 bg-gray-100 rounded-lg group-hover:bg-white group-hover:shadow-sm transition-all">
+                            {item.icon}
+                          </div>
+                          <div>
+                            <div className="text-sm font-semibold text-gray-900 group-hover:text-primary transition-colors">{item.name}</div>
+                            <div className="text-xs text-gray-500 mt-1">{item.desc}</div>
+                          </div>
+                        </a>
+                      </Link>
+                    ))}
+                  </div>
+                  <div className="mt-4 pt-4 border-t border-gray-100 bg-gray-50 -mx-6 -mb-6 px-6 py-4 flex justify-between items-center">
+                    <div className="text-xs text-gray-500">Looking for something custom?</div>
+                    <Link href="/contact">
+                      <a className="text-xs font-semibold text-primary hover:underline">Contact our sales team &rarr;</a>
+                    </Link>
+                  </div>
+                </motion.div>
+              )}
+            </AnimatePresence>
+          </div>
+
           <Link href="/contact">
-            <a className="bg-primary hover:bg-blue-700 text-white px-5 py-2 rounded-full text-sm font-medium transition-all shadow-lg shadow-blue-500/20 hover:shadow-blue-500/40">
+            <a className={`px-4 py-2 text-sm font-medium rounded-full transition-colors hover:bg-gray-100 ${location === '/contact' ? 'text-primary bg-blue-50' : 'text-gray-700'}`}>
+              Contact
+            </a>
+          </Link>
+        </div>
+
+        <div className="hidden md:block">
+           <Link href="/contact">
+            <a className="bg-primary hover:bg-blue-700 text-white px-6 py-2.5 rounded-full text-sm font-medium transition-all shadow-lg shadow-blue-500/20 hover:shadow-blue-500/40 hover:-translate-y-0.5">
               Get Started
             </a>
           </Link>
@@ -68,7 +187,7 @@ export function Navbar() {
 
         {/* Mobile Toggle */}
         <button
-          className="md:hidden p-2 text-gray-600"
+          className="md:hidden p-2 text-gray-600 relative z-50"
           onClick={() => setIsOpen(!isOpen)}
         >
           {isOpen ? <X /> : <Menu />}
@@ -79,28 +198,42 @@ export function Navbar() {
       <AnimatePresence>
         {isOpen && (
           <motion.div
-            initial={{ opacity: 0, height: 0 }}
-            animate={{ opacity: 1, height: "auto" }}
-            exit={{ opacity: 0, height: 0 }}
-            className="md:hidden bg-white border-t border-gray-100 overflow-hidden"
+            initial={{ opacity: 0, y: -20 }}
+            animate={{ opacity: 1, y: 0 }}
+            exit={{ opacity: 0, y: -20 }}
+            className="absolute top-0 left-0 w-full h-screen bg-white z-40 pt-24 px-6 overflow-y-auto"
           >
-            <div className="container mx-auto px-4 py-4 flex flex-col gap-4">
-              {navLinks.map((link) => (
-                <Link key={link.name} href={link.href}>
-                  <a
-                    className={`text-base font-medium py-2 block ${
-                      location === link.href ? "text-primary" : "text-gray-600"
-                    }`}
-                    onClick={() => setIsOpen(false)}
-                  >
-                    {link.name}
-                  </a>
-                </Link>
-              ))}
+            <div className="flex flex-col gap-6">
+              <Link href="/">
+                <a onClick={() => setIsOpen(false)} className="text-2xl font-bold text-gray-900">Home</a>
+              </Link>
+              
+              <div className="space-y-4">
+                <div className="text-sm font-semibold text-gray-500 uppercase tracking-wider">Company</div>
+                {companyList.map(item => (
+                  <Link key={item.name} href={item.href}>
+                    <a onClick={() => setIsOpen(false)} className="block text-lg font-medium text-gray-800 py-1">{item.name}</a>
+                  </Link>
+                ))}
+              </div>
+
+              <div className="space-y-4">
+                <div className="text-sm font-semibold text-gray-500 uppercase tracking-wider">Services</div>
+                {servicesList.map(item => (
+                  <Link key={item.name} href={item.href}>
+                    <a onClick={() => setIsOpen(false)} className="block text-lg font-medium text-gray-800 py-1">{item.name}</a>
+                  </Link>
+                ))}
+              </div>
+
+              <Link href="/contact">
+                <a onClick={() => setIsOpen(false)} className="text-2xl font-bold text-gray-900">Contact</a>
+              </Link>
+
               <Link href="/contact">
                 <a 
-                  className="bg-primary text-white text-center py-3 rounded-lg font-medium"
                   onClick={() => setIsOpen(false)}
+                  className="w-full bg-primary text-white text-center py-4 rounded-xl font-bold text-lg mt-4 shadow-lg shadow-blue-500/20"
                 >
                   Get Started
                 </a>
