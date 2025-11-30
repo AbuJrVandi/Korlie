@@ -6,6 +6,7 @@ import { Layout } from "@/components/layout/Layout";
 import Home from "@/pages/home";
 import About from "@/pages/about";
 import Services from "@/pages/services";
+import ServiceDetail from "@/pages/service-detail";
 import Team from "@/pages/team";
 import Careers from "@/pages/careers";
 import Contact from "@/pages/contact";
@@ -19,6 +20,7 @@ function Router() {
         <Route path="/" component={Home} />
         <Route path="/about" component={About} />
         <Route path="/services" component={Services} />
+        <Route path="/services/:slug" component={ServiceDetail} />
         <Route path="/team" component={Team} />
         <Route path="/careers" component={Careers} />
         <Route path="/contact" component={Contact} />

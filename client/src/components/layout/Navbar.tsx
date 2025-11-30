@@ -1,6 +1,6 @@
 import { Link, useLocation } from "wouter";
 import { useState, useEffect, useRef } from "react";
-import { Menu, X, ChevronDown, Code, CreditCard, Shield, Users, BarChart, Server, Smartphone } from "lucide-react";
+import { Menu, X, ChevronDown, Code, CreditCard, Shield, Users, BarChart, Server, Smartphone, Mail } from "lucide-react";
 import { motion, AnimatePresence } from "framer-motion";
 import logoImage from "@assets/generated_images/minimalist_blue_lion_head_logo_for_technology_company.png";
 
@@ -46,12 +46,12 @@ export function Navbar() {
   };
 
   const servicesList = [
-    { name: "Software Development", href: "/services", icon: <Code size={18} className="text-blue-600" />, desc: "Custom apps & platforms" },
-    { name: "Payment Services", href: "/services", icon: <CreditCard size={18} className="text-indigo-600" />, desc: "Secure transactions" },
-    { name: "IT Consulting", href: "/services", icon: <BarChart size={18} className="text-teal-600" />, desc: "Strategic guidance" },
-    { name: "Cyber Security", href: "/services", icon: <Shield size={18} className="text-red-600" />, desc: "Protection & compliance" },
-    { name: "FinTech Solutions", href: "/services", icon: <Smartphone size={18} className="text-orange-600" />, desc: "Financial technology" },
-    { name: "IT Management", href: "/services", icon: <Server size={18} className="text-purple-600" />, desc: "Infrastructure support" },
+    { name: "Software Development", href: "/services/software-development", icon: <Code size={18} className="text-blue-600" />, desc: "Custom apps & platforms" },
+    { name: "Payment Services", href: "/services/payment-services", icon: <CreditCard size={18} className="text-indigo-600" />, desc: "Secure transactions" },
+    { name: "IT Consulting", href: "/services/it-consulting", icon: <BarChart size={18} className="text-teal-600" />, desc: "Strategic guidance" },
+    { name: "Cyber Security", href: "/services/cyber-security", icon: <Shield size={18} className="text-red-600" />, desc: "Protection & compliance" },
+    { name: "FinTech Solutions", href: "/services/fintech-solutions", icon: <Smartphone size={18} className="text-orange-600" />, desc: "Financial technology" },
+    { name: "IT Management", href: "/services/it-management", icon: <Server size={18} className="text-purple-600" />, desc: "Infrastructure support" },
   ];
 
   const companyList = [
@@ -178,20 +178,30 @@ export function Navbar() {
         </div>
 
         <div className="hidden md:block">
-           <Link href="/contact">
-            <a className="bg-primary hover:bg-blue-700 text-white px-6 py-2.5 rounded-full text-sm font-medium transition-all shadow-lg shadow-blue-500/20 hover:shadow-blue-500/40 hover:-translate-y-0.5">
-              Get Started
-            </a>
-          </Link>
+           <a 
+             href="mailto:info@korlie.com"
+             className="flex items-center justify-center w-10 h-10 rounded-full bg-gray-100 text-gray-600 hover:bg-primary hover:text-white transition-all duration-300 shadow-sm hover:shadow-md"
+             title="Email Us"
+           >
+             <Mail size={20} />
+           </a>
         </div>
 
         {/* Mobile Toggle */}
-        <button
-          className="md:hidden p-2 text-gray-600 relative z-50"
-          onClick={() => setIsOpen(!isOpen)}
-        >
-          {isOpen ? <X /> : <Menu />}
-        </button>
+        <div className="flex items-center gap-4 md:hidden">
+          <a 
+            href="mailto:info@korlie.com"
+            className="flex items-center justify-center w-10 h-10 rounded-full bg-gray-100 text-gray-600 hover:bg-primary hover:text-white transition-all duration-300"
+          >
+            <Mail size={20} />
+          </a>
+          <button
+            className="p-2 text-gray-600 relative z-50"
+            onClick={() => setIsOpen(!isOpen)}
+          >
+            {isOpen ? <X /> : <Menu />}
+          </button>
+        </div>
       </div>
 
       {/* Mobile Menu */}
@@ -228,15 +238,6 @@ export function Navbar() {
 
               <Link href="/contact">
                 <a onClick={() => setIsOpen(false)} className="text-2xl font-bold text-gray-900">Contact</a>
-              </Link>
-
-              <Link href="/contact">
-                <a 
-                  onClick={() => setIsOpen(false)}
-                  className="w-full bg-primary text-white text-center py-4 rounded-xl font-bold text-lg mt-4 shadow-lg shadow-blue-500/20"
-                >
-                  Get Started
-                </a>
               </Link>
             </div>
           </motion.div>
