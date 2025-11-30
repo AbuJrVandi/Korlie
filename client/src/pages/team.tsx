@@ -5,6 +5,7 @@ import member2 from "@assets/generated_images/professional_headshot_of_diverse_a
 import member3 from "@assets/generated_images/professional_headshot_of_diverse_african_male_developer.png";
 import { ParticlesBackground } from "@/components/ui/animated-backgrounds";
 import { MotionImage } from "@/components/ui/motion-image";
+import heroBg from "@assets/generated_images/professional_group_of_diverse_business_people_looking_up_for_team_hero.png";
 
 export default function Team() {
   const team = [
@@ -57,8 +58,15 @@ export default function Team() {
       {/* Hero */}
       <section className="bg-gray-900 text-white py-32 relative overflow-hidden">
          <ParticlesBackground />
-         <div className="absolute inset-0 bg-[url('https://www.transparenttextures.com/patterns/hexellence.png')] opacity-10"></div>
-         <div className="absolute inset-0 bg-gradient-to-b from-transparent to-gray-900/95"></div>
+         <div className="absolute inset-0 z-0">
+            <MotionImage 
+              src={heroBg} 
+              alt="Team Background" 
+              className="w-full h-full object-cover opacity-30"
+              enableParallax={true}
+            />
+            <div className="absolute inset-0 bg-gradient-to-b from-transparent to-gray-900/95"></div>
+         </div>
          
         <div className="container mx-auto px-4 md:px-6 text-center relative z-10">
           <motion.h1 

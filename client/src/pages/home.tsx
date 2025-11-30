@@ -1,7 +1,7 @@
 import { motion } from "framer-motion";
 import { Link } from "wouter";
-import { ArrowRight, Code, Shield, Smartphone, CheckCircle, Globe, Users } from "lucide-react";
-import heroBg from "@assets/generated_images/abstract_blue_technology_network_background_for_hero_section.png";
+import { ArrowRight, Code, Shield, Smartphone, CheckCircle } from "lucide-react";
+import heroBg from "@assets/generated_images/cinematic_futuristic_african_smart_city_skyline_at_twilight_for_home_hero.png";
 import { MotionImage } from "@/components/ui/motion-image";
 import { ParticlesBackground, GridBackground } from "@/components/ui/animated-backgrounds";
 
@@ -15,11 +15,11 @@ export default function Home() {
           <MotionImage 
             src={heroBg} 
             alt="Technology Background" 
-            className="w-full h-full object-cover opacity-20"
+            className="w-full h-full object-cover opacity-40"
             enableParallax={true}
             enableScale={true}
           />
-          <div className="absolute inset-0 bg-gradient-to-b from-gray-900/50 via-gray-900/20 to-white"></div>
+          <div className="absolute inset-0 bg-gradient-to-b from-gray-900/80 via-gray-900/40 to-white/10"></div>
         </div>
 
         <div className="container mx-auto px-4 md:px-6 relative z-10">

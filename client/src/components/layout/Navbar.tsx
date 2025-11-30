@@ -82,12 +82,6 @@ export function Navbar() {
 
         {/* Desktop Nav */}
         <div className="hidden md:flex items-center gap-1">
-          <Link href="/">
-            <a className={`px-4 py-2 text-sm font-medium rounded-full transition-colors hover:bg-gray-100 ${location === '/' ? 'text-primary bg-blue-50' : 'text-gray-700'}`}>
-              Home
-            </a>
-          </Link>
-
           {/* Company Dropdown */}
           <div 
             className="relative"

@@ -1,6 +1,8 @@
 import { motion } from "framer-motion";
 import { Code, CreditCard, Shield, Server, BarChart, Smartphone, Check } from "lucide-react";
 import { GridBackground } from "@/components/ui/animated-backgrounds";
+import { MotionImage } from "@/components/ui/motion-image";
+import heroBg from "@assets/generated_images/abstract_digital_data_flow_visualization_for_services_hero.png";
 
 export default function Services() {
   const services = [
@@ -59,7 +61,15 @@ export default function Services() {
       {/* Hero */}
       <section className="bg-gray-900 text-white py-32 relative overflow-hidden">
         <GridBackground />
-        <div className="absolute inset-0 bg-gradient-to-b from-transparent to-gray-900/80"></div>
+        <div className="absolute inset-0 z-0">
+          <MotionImage 
+            src={heroBg} 
+            alt="Services Background" 
+            className="w-full h-full object-cover opacity-30"
+            enableParallax={true}
+          />
+          <div className="absolute inset-0 bg-gradient-to-b from-transparent to-gray-900/90"></div>
+        </div>
         <div className="container mx-auto px-4 md:px-6 text-center relative z-10">
           <motion.h1 
             className="text-5xl md:text-7xl font-bold mb-8"

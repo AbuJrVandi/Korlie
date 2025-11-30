@@ -1,6 +1,6 @@
 import { motion } from "framer-motion";
 import { Building, Users, Globe, Award, Zap, Target } from "lucide-react";
-import heroBg from "@assets/generated_images/modern_bright_corporate_office_abstract_background.png";
+import heroBg from "@assets/generated_images/modern_diverse_tech_team_collaborating_in_glass_office_for_about_hero.png";
 import { MotionImage } from "@/components/ui/motion-image";
 import { GradientFlowBackground, GeometricBackground } from "@/components/ui/animated-backgrounds";
 
@@ -14,7 +14,7 @@ export default function About() {
           <MotionImage 
             src={heroBg} 
             alt="Office Background" 
-            className="w-full h-full object-cover opacity-30"
+            className="w-full h-full object-cover opacity-40"
             enableParallax={true}
           />
           <div className="absolute inset-0 bg-gradient-to-r from-gray-900 via-gray-900/90 to-gray-900/50"></div>
