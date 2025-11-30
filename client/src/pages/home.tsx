@@ -12,9 +12,9 @@ export default function Home() {
       <section className="relative min-h-screen flex items-center pt-20 overflow-hidden bg-gray-900">
         <ParticlesBackground />
         <div className="absolute inset-0 z-0">
-          <MotionImage 
-            src={heroBg} 
-            alt="Technology Background" 
+          <MotionImage
+            src={heroBg}
+            alt="Technology Background"
             className="w-full h-full object-cover opacity-40"
             enableParallax={true}
             enableScale={true}
@@ -78,45 +78,50 @@ export default function Home() {
                 icon: <Code size={32} />,
                 title: "Software Development",
                 desc: "Custom web and mobile applications built with cutting-edge technologies to solve complex business challenges.",
-                color: "bg-blue-50 text-blue-600"
+                color: "bg-blue-50 text-blue-600",
+                href: "/services/software-development"
               },
               {
                 icon: <Smartphone size={32} />,
                 title: "Payment Services",
                 desc: "Secure and efficient payment processing solutions including our flagship platform, TenkiPay.",
-                color: "bg-indigo-50 text-indigo-600"
+                color: "bg-indigo-50 text-indigo-600",
+                href: "/services/payment-services"
               },
               {
                 icon: <Shield size={32} />,
                 title: "IT Consulting",
                 desc: "Strategic technology guidance to help your organization optimize operations and achieve digital transformation.",
-                color: "bg-teal-50 text-teal-600"
+                color: "bg-teal-50 text-teal-600",
+                href: "/services/it-consulting"
               }
             ].map((service, idx) => (
-              <motion.div
-                key={idx}
-                initial={{ opacity: 0, y: 30 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true }}
-                transition={{ delay: idx * 0.15 }}
-                whileHover={{ y: -10 }}
-                className="group p-10 rounded-3xl bg-white border border-gray-100 hover:border-primary/20 shadow-xl shadow-gray-100/50 hover:shadow-2xl hover:shadow-blue-500/10 transition-all duration-300 relative overflow-hidden"
-              >
-                <div className="absolute top-0 right-0 -mt-8 -mr-8 w-32 h-32 bg-gradient-to-br from-transparent to-gray-50 rounded-full opacity-50 group-hover:scale-150 transition-transform duration-500"></div>
-                
-                <div className={`w-16 h-16 rounded-2xl ${service.color} flex items-center justify-center mb-8 group-hover:scale-110 group-hover:rotate-3 transition-all duration-300 shadow-sm`}>
-                  {service.icon}
-                </div>
-                <h3 className="text-2xl font-bold text-gray-900 mb-4">{service.title}</h3>
-                <p className="text-gray-600 mb-8 leading-relaxed text-lg">
-                  {service.desc}
-                </p>
-                <Link href="/services">
-                  <a className="inline-flex items-center text-primary font-bold hover:gap-3 transition-all group-hover:text-blue-700">
-                    Learn more <ArrowRight size={18} className="ml-2" />
-                  </a>
-                </Link>
-              </motion.div>
+              <Link href={service.href}>
+                <a className="block h-full">
+                  <motion.div
+                    key={idx}
+                    initial={{ opacity: 0, y: 30 }}
+                    whileInView={{ opacity: 1, y: 0 }}
+                    viewport={{ once: true }}
+                    transition={{ delay: idx * 0.15 }}
+                    whileHover={{ y: -10 }}
+                    className="group p-10 rounded-3xl bg-white border border-gray-100 hover:border-primary/20 shadow-xl shadow-gray-100/50 hover:shadow-2xl hover:shadow-blue-500/10 transition-all duration-300 relative overflow-hidden h-full flex flex-col"
+                  >
+                    <div className="absolute top-0 right-0 -mt-8 -mr-8 w-32 h-32 bg-gradient-to-br from-transparent to-gray-50 rounded-full opacity-50 group-hover:scale-150 transition-transform duration-500"></div>
+
+                    <div className={`w-16 h-16 rounded-2xl ${service.color} flex items-center justify-center mb-8 group-hover:scale-110 group-hover:rotate-3 transition-all duration-300 shadow-sm`}>
+                      {service.icon}
+                    </div>
+                    <h3 className="text-2xl font-bold text-gray-900 mb-4">{service.title}</h3>
+                    <p className="text-gray-600 mb-8 leading-relaxed text-lg flex-grow">
+                      {service.desc}
+                    </p>
+                    <div className="inline-flex items-center text-primary font-bold hover:gap-3 transition-all group-hover:text-blue-700 mt-auto">
+                      Learn more <ArrowRight size={18} className="ml-2" />
+                    </div>
+                  </motion.div>
+                </a>
+              </Link>
             ))}
           </div>
         </div>
@@ -134,8 +139,8 @@ export default function Home() {
               { number: "100K+", label: "Active Users" },
               { number: "20+", label: "Enterprise Clients" }
             ].map((stat, idx) => (
-              <motion.div 
-                key={idx} 
+              <motion.div
+                key={idx}
                 className="p-4"
                 initial={{ opacity: 0, scale: 0.5 }}
                 whileInView={{ opacity: 1, scale: 1 }}
@@ -166,7 +171,7 @@ export default function Home() {
                 <p className="text-xl text-gray-600 mb-10 leading-relaxed">
                   We combine local expertise with global standards to deliver world-class technology solutions. Our commitment to excellence and innovation sets us apart.
                 </p>
-                
+
                 <div className="space-y-8">
                   {[
                     { title: "Expert Team", desc: "Highly skilled professionals passionate about technology." },
@@ -174,8 +179,8 @@ export default function Home() {
                     { title: "Innovation First", desc: "Leveraging the latest tech to solve real-world problems." },
                     { title: "Reliable Support", desc: "Dedicated support to ensure your systems run smoothly." }
                   ].map((item, idx) => (
-                    <motion.div 
-                      key={idx} 
+                    <motion.div
+                      key={idx}
                       className="flex gap-5"
                       initial={{ opacity: 0, x: -20 }}
                       whileInView={{ opacity: 1, x: 0 }}
@@ -194,9 +199,9 @@ export default function Home() {
                 </div>
               </motion.div>
             </div>
-            
+
             <div className="w-full md:w-1/2 relative">
-              <motion.div 
+              <motion.div
                 className="relative z-10 rounded-3xl shadow-2xl overflow-hidden border-8 border-white"
                 initial={{ opacity: 0, rotate: 5, y: 50 }}
                 whileInView={{ opacity: 1, rotate: 0, y: 0 }}
@@ -204,9 +209,9 @@ export default function Home() {
                 transition={{ duration: 0.8 }}
                 whileHover={{ scale: 1.02 }}
               >
-                 <MotionImage 
-                  src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80" 
-                  alt="Team Collaboration" 
+                <MotionImage
+                  src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80"
+                  alt="Team Collaboration"
                   className="w-full object-cover h-[600px]"
                 />
               </motion.div>
@@ -220,7 +225,7 @@ export default function Home() {
       {/* CTA Section */}
       <section className="py-32 bg-white">
         <div className="container mx-auto px-4 md:px-6">
-          <motion.div 
+          <motion.div
             className="bg-gradient-to-br from-blue-600 to-indigo-700 rounded-[3rem] p-12 md:p-24 text-center text-white relative overflow-hidden shadow-2xl shadow-blue-900/30"
             initial={{ opacity: 0, y: 50 }}
             whileInView={{ opacity: 1, y: 0 }}
@@ -231,7 +236,7 @@ export default function Home() {
             <div className="absolute inset-0 bg-[url('https://www.transparenttextures.com/patterns/cubes.png')] opacity-10 mix-blend-overlay"></div>
             <div className="absolute top-0 right-0 w-96 h-96 bg-white/10 rounded-full blur-3xl transform translate-x-1/2 -translate-y-1/2 animate-pulse"></div>
             <div className="absolute bottom-0 left-0 w-96 h-96 bg-black/10 rounded-full blur-3xl transform -translate-x-1/2 translate-y-1/2"></div>
-            
+
             <div className="relative z-10 max-w-4xl mx-auto">
               <h2 className="text-4xl md:text-6xl font-bold mb-8 tracking-tight">Ready to Transform Your Business?</h2>
               <p className="text-xl md:text-2xl text-blue-100 mb-12 leading-relaxed max-w-2xl mx-auto">

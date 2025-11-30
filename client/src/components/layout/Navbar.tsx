@@ -1,16 +1,18 @@
 import { Link, useLocation } from "wouter";
 import { useState, useEffect, useRef } from "react";
-import { Menu, X, ChevronDown, Code, CreditCard, Shield, Users, BarChart, Server, Smartphone, Mail } from "lucide-react";
+import { Menu, X, ChevronDown, Code, CreditCard, Shield, Users, BarChart, Server, Smartphone, Mail, Lightbulb } from "lucide-react";
 import { motion, AnimatePresence } from "framer-motion";
-import logoImage from "@assets/generated_images/minimalist_blue_lion_head_logo_for_technology_company.png";
+import logoImage from "@/assets/logo/Korlie_Lion_White_Clear.png";
 
 export function Navbar() {
   const [isOpen, setIsOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
   const [servicesOpen, setServicesOpen] = useState(false);
   const [companyOpen, setCompanyOpen] = useState(false);
+  const [projectOpen, setProjectOpen] = useState(false);
   const servicesTimeoutRef = useRef<NodeJS.Timeout | null>(null);
   const companyTimeoutRef = useRef<NodeJS.Timeout | null>(null);
+  const projectTimeoutRef = useRef<NodeJS.Timeout | null>(null);
   const [location] = useLocation();
 
   useEffect(() => {
@@ -25,6 +27,7 @@ export function Navbar() {
     if (servicesTimeoutRef.current) clearTimeout(servicesTimeoutRef.current);
     setServicesOpen(true);
     setCompanyOpen(false);
+    setProjectOpen(false);
   };
 
   const handleServicesLeave = () => {
@@ -37,11 +40,25 @@ export function Navbar() {
     if (companyTimeoutRef.current) clearTimeout(companyTimeoutRef.current);
     setCompanyOpen(true);
     setServicesOpen(false);
+    setProjectOpen(false);
   };
 
   const handleCompanyLeave = () => {
     companyTimeoutRef.current = setTimeout(() => {
       setCompanyOpen(false);
+    }, 150);
+  };
+
+  const handleProjectEnter = () => {
+    if (projectTimeoutRef.current) clearTimeout(projectTimeoutRef.current);
+    setProjectOpen(true);
+    setServicesOpen(false);
+    setCompanyOpen(false);
+  };
+
+  const handleProjectLeave = () => {
+    projectTimeoutRef.current = setTimeout(() => {
+      setProjectOpen(false);
     }, 150);
   };
 
@@ -60,30 +77,32 @@ export function Navbar() {
     { name: "Careers", href: "/careers", icon: <Users size={18} />, desc: "Join Korlie" },
   ];
 
+  const projectList = [
+    { name: "Tenkipay", href: "https://tenkipay.com/", icon: <CreditCard size={18} />, desc: "Payment solutions", external: true },
+    { name: "Plus232", href: "/projects/plus232", icon: <Smartphone size={18} />, desc: "Mobile services" },
+    { name: "Solution", href: "/projects/solution", icon: <Lightbulb size={18} />, desc: "Custom solutions" },
+  ];
+
   return (
     <nav
-      className={`fixed top-0 w-full z-50 transition-all duration-300 ${
-        scrolled || isOpen ? "bg-white/95 backdrop-blur-md shadow-md py-2" : "bg-transparent py-4"
-      }`}
+      className={`fixed top-0 w-full z-50 transition-all duration-300 ${scrolled || isOpen ? "bg-white/95 backdrop-blur-md shadow-md py-2" : "bg-transparent py-4"
+        }`}
     >
       <div className="container mx-auto px-4 md:px-6 flex items-center justify-between relative">
         <Link href="/">
           <a className="flex items-center gap-2 group z-50 relative">
-            <img 
-              src={logoImage} 
-              alt="Korlie Logo" 
-              className="h-10 w-10 object-contain transition-transform group-hover:scale-105" 
+            <img
+              src={logoImage}
+              alt="Korlie Logo"
+              className={`h-12 w-auto object-contain transition-all group-hover:scale-105 ${scrolled || isOpen ? "invert" : ""}`}
             />
-            <span className={`text-xl font-bold tracking-tight ${scrolled || isOpen ? "text-gray-900" : "text-gray-900"}`}>
-              Korlie
-            </span>
           </a>
         </Link>
 
         {/* Desktop Nav */}
         <div className="hidden md:flex items-center gap-1">
           {/* Company Dropdown */}
-          <div 
+          <div
             className="relative"
             onMouseEnter={handleCompanyEnter}
             onMouseLeave={handleCompanyLeave}
@@ -91,7 +110,7 @@ export function Navbar() {
             <button className={`flex items-center gap-1 px-4 py-2 text-sm font-medium rounded-full transition-colors hover:bg-gray-100 ${companyOpen ? 'text-primary bg-blue-50' : 'text-gray-700'}`}>
               Company <ChevronDown size={14} className={`transition-transform duration-200 ${companyOpen ? 'rotate-180' : ''}`} />
             </button>
-            
+
             <AnimatePresence>
               {companyOpen && (
                 <motion.div
@@ -120,7 +139,7 @@ export function Navbar() {
           </div>
 
           {/* Services Dropdown */}
-          <div 
+          <div
             className="relative"
             onMouseEnter={handleServicesEnter}
             onMouseLeave={handleServicesLeave}
@@ -128,7 +147,7 @@ export function Navbar() {
             <button className={`flex items-center gap-1 px-4 py-2 text-sm font-medium rounded-full transition-colors hover:bg-gray-100 ${servicesOpen ? 'text-primary bg-blue-50' : 'text-gray-700'}`}>
               Services <ChevronDown size={14} className={`transition-transform duration-200 ${servicesOpen ? 'rotate-180' : ''}`} />
             </button>
-            
+
             <AnimatePresence>
               {servicesOpen && (
                 <motion.div
@@ -164,6 +183,61 @@ export function Navbar() {
             </AnimatePresence>
           </div>
 
+          {/* Project Dropdown */}
+          <div
+            className="relative"
+            onMouseEnter={handleProjectEnter}
+            onMouseLeave={handleProjectLeave}
+          >
+            <button className={`flex items-center gap-1 px-4 py-2 text-sm font-medium rounded-full transition-colors hover:bg-gray-100 ${projectOpen ? 'text-primary bg-blue-50' : 'text-gray-700'}`}>
+              Project <ChevronDown size={14} className={`transition-transform duration-200 ${projectOpen ? 'rotate-180' : ''}`} />
+            </button>
+
+            <AnimatePresence>
+              {projectOpen && (
+                <motion.div
+                  initial={{ opacity: 0, y: 10, scale: 0.95 }}
+                  animate={{ opacity: 1, y: 0, scale: 1 }}
+                  exit={{ opacity: 0, y: 10, scale: 0.95 }}
+                  transition={{ duration: 0.2 }}
+                  className="absolute top-full left-0 mt-2 w-64 bg-white rounded-xl shadow-xl border border-gray-100 overflow-hidden p-2"
+                >
+                  {projectList.map((item) => (
+                    item.external ? (
+                      <a
+                        key={item.name}
+                        href={item.href}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="flex items-start gap-3 p-3 rounded-lg hover:bg-gray-50 transition-colors group"
+                      >
+                        <div className="mt-0.5 text-gray-500 group-hover:text-primary transition-colors">
+                          {item.icon}
+                        </div>
+                        <div>
+                          <div className="text-sm font-semibold text-gray-900 group-hover:text-primary transition-colors">{item.name}</div>
+                          <div className="text-xs text-gray-500">{item.desc}</div>
+                        </div>
+                      </a>
+                    ) : (
+                      <Link key={item.name} href={item.href}>
+                        <a className="flex items-start gap-3 p-3 rounded-lg hover:bg-gray-50 transition-colors group">
+                          <div className="mt-0.5 text-gray-500 group-hover:text-primary transition-colors">
+                            {item.icon}
+                          </div>
+                          <div>
+                            <div className="text-sm font-semibold text-gray-900 group-hover:text-primary transition-colors">{item.name}</div>
+                            <div className="text-xs text-gray-500">{item.desc}</div>
+                          </div>
+                        </a>
+                      </Link>
+                    )
+                  ))}
+                </motion.div>
+              )}
+            </AnimatePresence>
+          </div>
+
           <Link href="/contact">
             <a className={`px-4 py-2 text-sm font-medium rounded-full transition-colors hover:bg-gray-100 ${location === '/contact' ? 'text-primary bg-blue-50' : 'text-gray-700'}`}>
               Contact
@@ -172,18 +246,18 @@ export function Navbar() {
         </div>
 
         <div className="hidden md:block">
-           <a 
-             href="mailto:info@korlie.com"
-             className="flex items-center justify-center w-10 h-10 rounded-full bg-gray-100 text-gray-600 hover:bg-primary hover:text-white transition-all duration-300 shadow-sm hover:shadow-md"
-             title="Email Us"
-           >
-             <Mail size={20} />
-           </a>
+          <a
+            href="mailto:info@korlie.com"
+            className="flex items-center justify-center w-10 h-10 rounded-full bg-gray-100 text-gray-600 hover:bg-primary hover:text-white transition-all duration-300 shadow-sm hover:shadow-md"
+            title="Email Us"
+          >
+            <Mail size={20} />
+          </a>
         </div>
 
         {/* Mobile Toggle */}
         <div className="flex items-center gap-4 md:hidden">
-          <a 
+          <a
             href="mailto:info@korlie.com"
             className="flex items-center justify-center w-10 h-10 rounded-full bg-gray-100 text-gray-600 hover:bg-primary hover:text-white transition-all duration-300"
           >
@@ -211,7 +285,7 @@ export function Navbar() {
               <Link href="/">
                 <a onClick={() => setIsOpen(false)} className="text-2xl font-bold text-gray-900">Home</a>
               </Link>
-              
+
               <div className="space-y-4">
                 <div className="text-sm font-semibold text-gray-500 uppercase tracking-wider">Company</div>
                 {companyList.map(item => (
@@ -227,6 +301,28 @@ export function Navbar() {
                   <Link key={item.name} href={item.href}>
                     <a onClick={() => setIsOpen(false)} className="block text-lg font-medium text-gray-800 py-1">{item.name}</a>
                   </Link>
+                ))}
+              </div>
+
+              <div className="space-y-4">
+                <div className="text-sm font-semibold text-gray-500 uppercase tracking-wider">Project</div>
+                {projectList.map(item => (
+                  item.external ? (
+                    <a
+                      key={item.name}
+                      href={item.href}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      onClick={() => setIsOpen(false)}
+                      className="block text-lg font-medium text-gray-800 py-1"
+                    >
+                      {item.name}
+                    </a>
+                  ) : (
+                    <Link key={item.name} href={item.href}>
+                      <a onClick={() => setIsOpen(false)} className="block text-lg font-medium text-gray-800 py-1">{item.name}</a>
+                    </Link>
+                  )
                 ))}
               </div>
 

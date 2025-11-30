@@ -1,6 +1,6 @@
 import { Link } from "wouter";
 import { Facebook, Twitter, Linkedin, Instagram, Mail, MapPin, Phone } from "lucide-react";
-import logoImage from "@assets/generated_images/minimalist_blue_lion_head_logo_for_technology_company.png";
+import logoImage from "@/assets/logo/Korlie_Lion_White_Clear.png";
 
 export function Footer() {
   return (
@@ -10,23 +10,26 @@ export function Footer() {
           {/* Brand Column */}
           <div>
             <div className="flex items-center gap-2 mb-6">
-              <img src={logoImage} alt="Korlie Logo" className="h-10 w-10 brightness-0 invert" />
-              <span className="text-xl font-bold">Korlie</span>
+              <Link href="/">
+                <a className="block">
+                  <img src={logoImage} alt="Korlie Logo" className="h-12 w-auto hover:opacity-80 transition-opacity" />
+                </a>
+              </Link>
             </div>
             <p className="text-gray-400 mb-6 leading-relaxed">
               Enhancing lives and livelihoods through innovative technology solutions. Bringing opportunity closer to every citizen of the world.
             </p>
             <div className="flex gap-4">
-              <a href="#" className="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center hover:bg-primary transition-colors text-white">
+              <a href="https://www.linkedin.com/company/korlie-limited/" className="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center hover:bg-primary transition-colors text-white">
                 <Linkedin size={18} />
               </a>
-              <a href="#" className="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center hover:bg-primary transition-colors text-white">
+              <a href="https://x.com/korlie_limited?s=21" className="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center hover:bg-primary transition-colors text-white">
                 <Twitter size={18} />
               </a>
-              <a href="#" className="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center hover:bg-primary transition-colors text-white">
+              <a href="https://www.facebook.com/share/17g4T7jrpJ/?mibextid=wwXIfr" className="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center hover:bg-primary transition-colors text-white">
                 <Facebook size={18} />
               </a>
-              <a href="#" className="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center hover:bg-primary transition-colors text-white">
+              <a href="https://www.instagram.com/korlielimited?igsh=MTdlcTh3cjNyc3h0eA==" className="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center hover:bg-primary transition-colors text-white">
                 <Instagram size={18} />
               </a>
             </div>
@@ -36,11 +39,11 @@ export function Footer() {
           <div>
             <h3 className="text-lg font-semibold mb-6">Our Services</h3>
             <ul className="space-y-4">
-              <li><Link href="/services"><a className="text-gray-400 hover:text-primary transition-colors">IT Consulting</a></Link></li>
-              <li><Link href="/services"><a className="text-gray-400 hover:text-primary transition-colors">Software Development</a></Link></li>
-              <li><Link href="/services"><a className="text-gray-400 hover:text-primary transition-colors">Payment Services</a></Link></li>
-              <li><Link href="/services"><a className="text-gray-400 hover:text-primary transition-colors">Cyber Security</a></Link></li>
-              <li><Link href="/services"><a className="text-gray-400 hover:text-primary transition-colors">FinTech Solutions</a></Link></li>
+              <li><Link href="/services/it-consulting"><a className="text-gray-400 hover:text-primary transition-colors">IT Consulting</a></Link></li>
+              <li><Link href="/services/software-development"><a className="text-gray-400 hover:text-primary transition-colors">Software Development</a></Link></li>
+              <li><Link href="/services/payment-services"><a className="text-gray-400 hover:text-primary transition-colors">Payment Services</a></Link></li>
+              <li><Link href="/services/cyber-security"><a className="text-gray-400 hover:text-primary transition-colors">Cyber Security</a></Link></li>
+              <li><Link href="/services/fintech-solutions"><a className="text-gray-400 hover:text-primary transition-colors">FinTech Solutions</a></Link></li>
             </ul>
           </div>
 
@@ -62,12 +65,9 @@ export function Footer() {
             <ul className="space-y-4">
               <li className="flex items-start gap-3 text-gray-400">
                 <MapPin className="mt-1 text-primary shrink-0" size={18} />
-                <span>123 Tech Avenue,<br />Freetown, Sierra Leone</span>
+                <span>59 Old Railway Line Wilberforce<br />Freetown, Sierra Leone</span>
               </li>
-              <li className="flex items-center gap-3 text-gray-400">
-                <Phone className="text-primary shrink-0" size={18} />
-                <span>+232 76 000 000</span>
-              </li>
+
               <li className="flex items-center gap-3 text-gray-400">
                 <Mail className="text-primary shrink-0" size={18} />
                 <span>info@korlie.com</span>
