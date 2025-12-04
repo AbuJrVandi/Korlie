@@ -56,3 +56,6 @@ vite.config.ts.*
 # OS
 .DS_Store
 Thumbs.db
+
+# Design files (large)
+*.psd
