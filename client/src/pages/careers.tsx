@@ -5,6 +5,7 @@ import { Briefcase, MapPin, Clock } from "lucide-react";
 import { MotionImage } from "@/components/ui/motion-image";
 import { GeometricBackground } from "@/components/ui/animated-backgrounds";
 import heroBg from "@assets/generated_images/inspiring_modern_workspace_with_laptop_and_coffee_for_careers_hero.png";
+import setImg from "@assets/generated_images/set.jpeg";
 
 export default function Careers() {
   const jobs = [
@@ -43,16 +44,16 @@ export default function Careers() {
       <section className="bg-gray-900 text-white py-32 relative overflow-hidden">
         <GeometricBackground />
         <div className="absolute inset-0 z-0">
-          <MotionImage 
-            src={heroBg} 
-            alt="Careers Background" 
+          <MotionImage
+            src={heroBg}
+            alt="Careers Background"
             className="w-full h-full object-cover opacity-30"
             enableParallax={true}
           />
           <div className="absolute inset-0 bg-gradient-to-b from-transparent to-gray-900/80"></div>
         </div>
         <div className="container mx-auto px-4 md:px-6 text-center relative z-10">
-          <motion.h1 
+          <motion.h1
             className="text-5xl md:text-7xl font-bold mb-8"
             initial={{ opacity: 0, y: -20 }}
             animate={{ opacity: 1, y: 0 }}
@@ -60,66 +61,67 @@ export default function Careers() {
           >
             Join Our Team
           </motion.h1>
-          <motion.p 
+          <motion.p
             className="text-xl md:text-2xl text-gray-300 max-w-3xl mx-auto leading-relaxed"
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.2, duration: 0.8 }}
           >
-            Build the future of technology in Africa with us. We're looking for passionate individuals to help us make a difference.
+            At Korlie, we’re not just building software — we’re building the future.
+            If you’re passionate about innovation, impact, and creating solutions that change lives, we want you on our team.
           </motion.p>
         </div>
       </section>
 
       {/* Culture */}
       <section className="py-32 bg-white">
-         <div className="container mx-auto px-4 md:px-6">
-           <div className="grid grid-cols-1 md:grid-cols-2 gap-20 items-center">
-             <motion.div
-               initial={{ opacity: 0, x: -30 }}
-               whileInView={{ opacity: 1, x: 0 }}
-               viewport={{ once: true }}
-             >
-               <h2 className="text-4xl md:text-5xl font-bold mb-8 text-gray-900">Why Work at Korlie?</h2>
-               <ul className="space-y-6">
-                 {[
-                   "Continuous Learning & Development",
-                   "Inclusive & Collaborative Culture",
-                   "Competitive Compensation & Benefits",
-                   "Impactful Work That Matters",
-                   "Flexible Work Arrangements"
-                 ].map((item, i) => (
-                   <li key={i} className="flex items-center gap-4 text-xl text-gray-700">
-                     <div className="w-3 h-3 rounded-full bg-primary shrink-0"></div>
-                     {item}
-                   </li>
-                 ))}
-               </ul>
-             </motion.div>
-             <div className="relative">
-               <motion.div 
-                 className="absolute inset-0 bg-primary/10 rounded-[2rem] transform translate-x-8 translate-y-8"
-                 initial={{ opacity: 0 }}
-                 whileInView={{ opacity: 1 }}
-                 viewport={{ once: true }}
-               />
-               <motion.div 
-                 className="relative z-10 rounded-[2rem] overflow-hidden shadow-2xl"
-                 initial={{ opacity: 0, y: 50 }}
-                 whileInView={{ opacity: 1, y: 0 }}
-                 viewport={{ once: true }}
-                 transition={{ duration: 0.8 }}
-               >
-                 <MotionImage 
-                  src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?ixlib=rb-4.0.3&auto=format&fit=crop&w=1471&q=80" 
-                  alt="Office Culture" 
+        <div className="container mx-auto px-4 md:px-6">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-20 items-center">
+            <motion.div
+              initial={{ opacity: 0, x: -30 }}
+              whileInView={{ opacity: 1, x: 0 }}
+              viewport={{ once: true }}
+            >
+              <h2 className="text-4xl md:text-5xl font-bold mb-8 text-gray-900">Why Work at Korlie?</h2>
+              <ul className="space-y-6">
+                {[
+                  "Continuous Learning & Development",
+                  "Inclusive & Collaborative Culture",
+                  "Competitive Compensation & Benefits",
+                  "Impactful Work That Matters",
+                  "Flexible Work Arrangements"
+                ].map((item, i) => (
+                  <li key={i} className="flex items-center gap-4 text-xl text-gray-700">
+                    <div className="w-3 h-3 rounded-full bg-primary shrink-0"></div>
+                    {item}
+                  </li>
+                ))}
+              </ul>
+            </motion.div>
+            <div className="relative">
+              <motion.div
+                className="absolute inset-0 bg-primary/10 rounded-[2rem] transform translate-x-8 translate-y-8"
+                initial={{ opacity: 0 }}
+                whileInView={{ opacity: 1 }}
+                viewport={{ once: true }}
+              />
+              <motion.div
+                className="relative z-10 rounded-[2rem] overflow-hidden shadow-2xl"
+                initial={{ opacity: 0, y: 50 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true }}
+                transition={{ duration: 0.8 }}
+              >
+                <MotionImage
+                  src={setImg}
+                  alt="Office Culture"
                   className="w-full h-[500px] object-cover"
                   enableParallax={true}
-                 />
-               </motion.div>
-             </div>
-           </div>
-         </div>
+                />
+              </motion.div>
+            </div>
+          </div>
+        </div>
       </section>
 
       {/* Open Positions */}

@@ -1,0 +1,101 @@
+# Marketing Event Gallery Page
+
+## Hero Section
+
+**Heading:** Events Gallery
+
+**Description:**
+Explore our portfolio of premium corporate events, technology showcases, and industry-leading conferences across Sierra Leone.
+
+### Statistics
+- 50+ Events Covered
+- 1000+ Photos Available
+- 15,000+ Attendees
+
+---
+
+## Filter Categories
+
+**Showing X events**
+
+- All Events
+- Flyers
+- Tech Events
+- Product Launches
+- Conferences
+
+---
+
+## Gallery Items
+
+### Tech Innovation Summit 2024
+**Category:** Tech Events
+**Location:** Freetown Convention Center
+**Date:** March 15, 2024
+
+---
+
+### Annual Corporate Gala
+**Category:** Flyers
+**Location:** Radisson Blu Mammy Yoko
+**Date:** February 20, 2024
+
+---
+
+### Product Launch Event
+**Category:** Product Launches
+**Location:** Bintumani Hotel
+**Date:** January 10, 2024
+
+---
+
+### Business Leadership Forum
+**Category:** Conferences
+**Location:** Freetown International Conference Center
+**Date:** April 5, 2024
+
+---
+
+### Digital Innovation Workshop
+**Category:** Tech Events
+**Location:** Sierra Leone Innovation Hub
+**Date:** May 12, 2024
+
+---
+
+### Brand Strategy Summit
+**Category:** Flyers
+**Location:** Atlantic Lumley Hotel
+**Date:** June 18, 2024
+
+---
+
+### Startup Pitch Competition
+**Category:** Product Launches
+**Location:** Impact Hub Freetown
+**Date:** July 22, 2024
+
+---
+
+### Tech Leaders Conference
+**Category:** Conferences
+**Location:** Radisson Blu Mammy Yoko
+**Date:** August 8, 2024
+
+---
+
+### Excellence Awards Ceremony
+**Category:** Flyers
+**Location:** Bintumani Hotel
+**Date:** September 14, 2024
+
+---
+
+## Call to Action
+
+**Heading:** Need Event Coverage?
+
+**Description:**
+Let Korlie Limited capture your next corporate event with premium photography and videography services.
+
+**Button:** Get in Touch

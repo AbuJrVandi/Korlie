@@ -51,15 +51,6 @@ export default function Services() {
       features: ["Network Administration", "Cloud Services", "Server Management", "Help Desk Support"],
       color: "bg-purple-50 text-purple-600",
       href: "/services/it-management"
-    },
-    {
-      id: "fintech",
-      icon: <Smartphone size={40} />,
-      title: "FinTech Platforms",
-      desc: "Innovative financial technology solutions driving the future of banking and finance in Africa.",
-      features: ["Mobile Banking Apps", "Micro-lending Platforms", "Agency Banking", "Financial Inclusion Tools"],
-      color: "bg-orange-50 text-orange-600",
-      href: "/services/fintech-solutions"
     }
   ];
 

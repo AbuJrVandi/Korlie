@@ -1,6 +1,12 @@
+/* Google Fonts - Outfit (Display) and Inter (Body) */
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap');
+
+/* Tailwind CSS v4 - Custom directives for IDE compatibility */
+/* stylelint-disable at-rule-no-unknown */
 @import "tailwindcss";
 @import "tw-animate-css";
 
+/* Custom variant for dark mode */
 @custom-variant dark (&:is(.dark *));
 
 @theme inline {
@@ -23,49 +29,62 @@
   --color-border: hsl(var(--border));
   --color-input: hsl(var(--input));
   --color-ring: hsl(var(--ring));
-  
+  --color-royal-purple: hsl(var(--royal-purple));
+  --color-deep-navy: hsl(var(--deep-navy));
+
   --radius-sm: calc(var(--radius) - 4px);
   --radius-md: calc(var(--radius) - 2px);
   --radius-lg: var(--radius);
-  
+
   --font-sans: 'Inter', sans-serif;
+  --font-display: 'Outfit', sans-serif;
 }
 
 :root {
-  /* Brand Colors from Spec */
-  /* Primary: #0066FF -> 216 100% 50% */
-  /* Primary Dark: #0052CC -> 216 100% 40% */
-  /* Primary Light: #3385FF -> 216 100% 60% */
-  
+  /* Dark Corporate Luxury Color Scheme */
+  /* Base: Deep Navy/Black for exclusive, cinematic feel */
+  /* Accent: Royal Purple for creativity and luxury */
+
   --background: 0 0% 100%;
-  --foreground: 222 47% 11%; /* Gray 900 */
+  --foreground: 240 10% 3.9%;
+  /* Deep Navy/Black for text */
 
   --card: 0 0% 100%;
-  --card-foreground: 222 47% 11%;
+  --card-foreground: 240 10% 3.9%;
 
   --popover: 0 0% 100%;
-  --popover-foreground: 222 47% 11%;
+  --popover-foreground: 240 10% 3.9%;
 
-  --primary: 216 100% 50%; /* #0066FF */
+  --primary: 216 100% 50%;
+  /* Keeping existing blue for consistency */
   --primary-foreground: 0 0% 100%;
 
-  --secondary: 210 40% 96.1%; /* Gray 100ish */
-  --secondary-foreground: 222 47% 11%;
+  --secondary: 240 4.8% 95.9%;
+  /* Light gray */
+  --secondary-foreground: 240 5.9% 10%;
 
-  --muted: 210 40% 96.1%;
-  --muted-foreground: 215.4 16.3% 46.9%; /* Gray 500 */
+  --muted: 240 4.8% 95.9%;
+  --muted-foreground: 240 3.8% 46.1%;
+  /* Medium gray */
 
-  --accent: 210 40% 96.1%;
-  --accent-foreground: 222 47% 11%;
+  --accent: 240 4.8% 95.9%;
+  --accent-foreground: 240 5.9% 10%;
 
   --destructive: 0 84.2% 60.2%;
-  --destructive-foreground: 210 40% 98%;
+  --destructive-foreground: 0 0% 100%;
 
-  --border: 214.3 31.8% 91.4%; /* Gray 200 */
-  --input: 214.3 31.8% 91.4%;
+  --border: 240 5.9% 90%;
+  /* Subtle border */
+  --input: 240 5.9% 90%;
   --ring: 216 100% 50%;
 
-  --radius: 0.5rem;
+  /* Brand Colors */
+  --royal-purple: 263 70% 50%;
+  /* Royal Purple - creativity & luxury */
+  --deep-navy: 240 10% 3.9%;
+  /* Deep Navy/Black - base theme */
+
+  --radius: 0.75rem;
 }
 
 .dark {
@@ -102,16 +121,46 @@
   * {
     @apply border-border;
   }
+
+  html {
+    -webkit-text-size-adjust: 100%;
+    -webkit-tap-highlight-color: transparent;
+    scroll-behavior: smooth;
+  }
+
   body {
     @apply font-sans antialiased bg-background text-foreground;
+    min-height: 100vh;
+    min-height: -webkit-fill-available;
+  }
+
+  /* Better touch target sizing for mobile */
+  button,
+  a {
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  /* Smooth scrolling for all browsers */
+  @media (prefers-reduced-motion: no-preference) {
+    html {
+      scroll-behavior: smooth;
+    }
   }
 }
 
 /* Custom Animations */
 @keyframes float {
-  0% { transform: translateY(0px); }
-  50% { transform: translateY(-10px); }
-  100% { transform: translateY(0px); }
+  0% {
+    transform: translateY(0px);
+  }
+
+  50% {
+    transform: translateY(-10px);
+  }
+
+  100% {
+    transform: translateY(0px);
+  }
 }
 
 .animate-float {
@@ -122,9 +171,11 @@
   0% {
     background-position: 0% 50%;
   }
+
   50% {
     background-position: 100% 50%;
   }
+
   100% {
     background-position: 0% 50%;
   }
@@ -135,9 +186,62 @@
   animation: gradient-xy 15s ease infinite;
 }
 
+/* Entrance Animations */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fadeInUp {
+  animation: fadeInUp 0.6s ease-out forwards;
+}
+
+@keyframes scaleIn {
+  from {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.animate-scaleIn {
+  animation: scaleIn 0.4s ease-out forwards;
+}
+
+@keyframes slideDown {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-slideDown {
+  animation: slideDown 0.3s ease-out forwards;
+}
+
 /* Custom Utilities */
 .text-gradient {
   @apply bg-clip-text text-transparent bg-gradient-to-r from-primary to-[#00C2FF];
+}
+
+.text-purple-gradient {
+  @apply bg-clip-text text-transparent bg-gradient-to-r from-[hsl(var(--royal-purple))] to-purple-400;
 }
 
 .glass {
@@ -146,4 +250,40 @@
 
 .dark .glass {
   @apply bg-black/80 backdrop-blur-md border border-white/10 shadow-lg;
+}
+
+/* Premium Glow Effects */
+.glow-purple {
+  box-shadow: 0 0 20px hsla(263, 70%, 50%, 0.3);
+}
+
+.hover-glow {
+  transition: box-shadow 0.3s ease;
+}
+
+.hover-glow:hover {
+  box-shadow: 0 0 30px hsla(263, 70%, 50%, 0.4);
+}
+
+/* Masonry Grid Utilities */
+.masonry-grid {
+  column-count: 1;
+  column-gap: 1rem;
+}
+
+@media (min-width: 768px) {
+  .masonry-grid {
+    column-count: 2;
+  }
+}
+
+@media (min-width: 1024px) {
+  .masonry-grid {
+    column-count: 3;
+  }
+}
+
+.masonry-item {
+  break-inside: avoid;
+  margin-bottom: 1rem;
 }

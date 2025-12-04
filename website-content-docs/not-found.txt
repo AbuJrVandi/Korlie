@@ -1,0 +1,7 @@
+# 404 Not Found Page
+
+## Heading
+404 | Page Not Found
+
+## Message
+Did you forget to add the page to the router?

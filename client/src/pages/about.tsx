@@ -1,6 +1,6 @@
 import { motion } from "framer-motion";
 import { Building, Users, Globe, Award, Zap, Target } from "lucide-react";
-import heroBg from "@assets/generated_images/modern_diverse_tech_team_collaborating_in_glass_office_for_about_hero.png";
+import heroBg from "@assets/generated_images/WhatsApp Image 2025-12-03 at 05.26.21.jpeg";
 import { MotionImage } from "@/components/ui/motion-image";
 import { GradientFlowBackground, GeometricBackground } from "@/components/ui/animated-backgrounds";
 
@@ -11,15 +11,15 @@ export default function About() {
       <section className="relative py-32 bg-gray-900 text-white overflow-hidden">
         <GradientFlowBackground />
         <div className="absolute inset-0 z-0">
-          <MotionImage 
-            src={heroBg} 
-            alt="Office Background" 
+          <MotionImage
+            src={heroBg}
+            alt="Office Background"
             className="w-full h-full object-cover opacity-40"
             enableParallax={true}
           />
           <div className="absolute inset-0 bg-gradient-to-r from-gray-900 via-gray-900/90 to-gray-900/50"></div>
         </div>
-        
+
         <div className="container mx-auto px-4 md:px-6 relative z-10">
           <div className="max-w-4xl">
             <motion.div
@@ -31,9 +31,9 @@ export default function About() {
                 <div className="h-1 w-20 bg-primary"></div>
                 <span className="text-blue-300 font-medium tracking-widest uppercase">About Korlie</span>
               </div>
-              <h1 className="text-5xl md:text-7xl font-bold mb-8 leading-tight">Building the Digital <br/>Infrastructure of <span className="text-primary">Tomorrow</span></h1>
-              <p className="text-xl md:text-2xl text-gray-300 leading-relaxed max-w-3xl">
-                Korlie Limited is a Sierra Leone-based technology company founded in 2020. We are driven by a vision to use technology to enhance lives and livelihoods, bringing opportunity closer to every citizen of the world.
+              <h1 className="text-3xl md:text-5xl font-bold mb-6 leading-tight">We Believe that We Can Solve Real Life Challenges Using Technology With <span className="text-primary">Inclusive Approach</span></h1>
+              <p className="text-base md:text-lg text-gray-300 leading-relaxed max-w-3xl">
+                Korlie, a Technology company birthed in Sierra Leone in 2020. We work with our clients to solve their business challenges through innovative digital technologies. Korlie brings a wide range of digital solutions i.e., Data capturing, processing and analysis, visualisation, IoT, and Machine Learning. We involve our clients to understand their needs and design solutions that answer those challenges.
               </p>
             </motion.div>
           </div>
@@ -45,7 +45,7 @@ export default function About() {
         <GeometricBackground />
         <div className="container mx-auto px-4 md:px-6 relative z-10">
           <div className="grid grid-cols-1 md:grid-cols-2 gap-12">
-            <motion.div 
+            <motion.div
               className="bg-blue-50/50 backdrop-blur-sm p-12 rounded-[2.5rem] border border-blue-100 relative overflow-hidden group hover:shadow-2xl transition-all duration-500"
               initial={{ opacity: 0, y: 30 }}
               whileInView={{ opacity: 1, y: 0 }}
@@ -66,7 +66,7 @@ export default function About() {
               </div>
             </motion.div>
 
-            <motion.div 
+            <motion.div
               className="bg-gray-50/50 backdrop-blur-sm p-12 rounded-[2.5rem] border border-gray-100 relative overflow-hidden group hover:shadow-2xl transition-all duration-500"
               initial={{ opacity: 0, y: 30 }}
               whileInView={{ opacity: 1, y: 0 }}
@@ -95,7 +95,7 @@ export default function About() {
       <section className="py-32 bg-gray-50 relative">
         <div className="container mx-auto px-4 md:px-6">
           <div className="text-center mb-20">
-            <motion.h2 
+            <motion.h2
               className="text-4xl md:text-5xl font-bold text-gray-900 mb-6"
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
@@ -103,7 +103,7 @@ export default function About() {
             >
               Our Core Values
             </motion.h2>
-            <motion.p 
+            <motion.p
               className="text-xl text-gray-600 max-w-2xl mx-auto"
               initial={{ opacity: 0 }}
               whileInView={{ opacity: 1 }}
@@ -167,8 +167,8 @@ export default function About() {
                   { year: "2024", title: "Regional Growth", desc: "Expanded operations to neighboring countries and established key partnerships." },
                   { year: "Present", title: "Continuing Innovation", desc: "Working on cutting-edge AI and mapping solutions for the future." }
                 ].map((item, idx) => (
-                  <motion.div 
-                    key={idx} 
+                  <motion.div
+                    key={idx}
                     className="relative"
                     initial={{ opacity: 0, x: 20 }}
                     whileInView={{ opacity: 1, x: 0 }}

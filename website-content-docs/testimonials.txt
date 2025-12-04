@@ -1,0 +1,99 @@
+# Testimonials Page
+
+## Hero Section
+
+**Heading:** Client **Success Stories**
+
+**Description:**
+Hear from the industry leaders who trust Korlie to deliver exceptional marketing and event experiences.
+
+---
+
+## Featured Testimonial
+
+**Author:** Cynthia Tsumake
+**Role:** Managing Director
+**Company:** Korlie Limited
+**Badge:** Featured
+
+**Testimonial:**
+"Korlie transformed our annual tech summit into an unforgettable experience. Their attention to detail and creative marketing approach exceeded all expectations. The event photography was absolutely stunning."
+
+**Rating:** ⭐⭐⭐⭐⭐
+
+---
+
+## Client Testimonials
+
+### Michael Chen
+**Role:** Marketing Director
+**Company:** Global Finance Corp
+
+**Testimonial:**
+"Professional, reliable, and incredibly creative. Korlie's team delivered beyond our expectations for our product launch event."
+
+**Rating:** ⭐⭐⭐⭐⭐
+
+---
+
+### Emily Rodriguez
+**Role:** VP of Operations
+**Company:** InnovateTech
+
+**Testimonial:**
+"Working with Korlie was seamless from start to finish. They understood our vision and brought it to life with exceptional execution."
+
+**Rating:** ⭐⭐⭐⭐⭐
+
+---
+
+### David Thompson
+**Role:** Founder
+**Company:** StartupHub Africa
+
+**Testimonial:**
+"The marketing and event services provided by Korlie helped us establish a strong brand presence. Highly recommended!"
+
+**Rating:** ⭐⭐⭐⭐⭐
+
+---
+
+### Amanda Williams
+**Role:** Event Manager
+**Company:** Corporate Events Plus
+
+**Testimonial:**
+"Exceptional service and creativity. Korlie's team made our corporate gala a resounding success."
+
+**Rating:** ⭐⭐⭐⭐⭐
+
+---
+
+### James Patterson
+**Role:** Chief Strategy Officer
+**Company:** Digital Innovations Ltd
+
+**Testimonial:**
+"From concept to execution, Korlie demonstrated professionalism and innovation at every step."
+
+**Rating:** ⭐⭐⭐⭐⭐
+
+---
+
+## Statistics
+
+- **500+** Events Delivered
+- **98%** Client Satisfaction
+- **50+** Enterprise Clients
+- **10+** Years Experience
+
+---
+
+## Call to Action
+
+**Heading:** Join Our Success Stories
+
+**Description:**
+Experience the same level of excellence that our clients rave about. Let's create something extraordinary together.
+
+**Button:** Start Your Project

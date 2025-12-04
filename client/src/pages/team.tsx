@@ -6,9 +6,10 @@ import osman from "@/assets/team/Osman-Kabba.png";
 import mmah from "@/assets/team/Mmah-Zombo.png";
 import mohamedD from "@/assets/team/Mohamed-Dumbuya.png";
 import dugba from "@/assets/team/Dugba-Kenneh.png";
+import Annabellita from "@/assets/team/1toby.png";
 import { ParticlesBackground } from "@/components/ui/animated-backgrounds";
 import { MotionImage } from "@/components/ui/motion-image";
-import heroBg from "@assets/generated_images/professional_group_of_diverse_business_people_looking_up_for_team_hero.png";
+import heroBg from "@assets/generated_images/1team.png";
 
 export default function Team() {
   const team = [
@@ -31,7 +32,14 @@ export default function Team() {
       role: "Chief Financial Officer",
       image: mohamedD,
       bio: "Responsible for overseeing our financial operations, ensuring our business is profitable, and managing our financial resources.",
-      social: { linkedin: "#", twitter: "#", email: "mohamed.dumbuya@korlie.com" }
+      social: { linkedin: "#", email: "mohamed.dumbuya@korlie.com" }
+    },
+    {
+      name: "Annabellita Toby",
+      role: "Human Resource Management",
+      image: Annabellita,
+      bio: "Responsible for overseeing human resources, talent acquisition, and employee development.",
+      social: { linkedin: "#", email: "annabellita@korlie.com" }
     },
     {
       name: "M'mah Zombo",
@@ -45,14 +53,14 @@ export default function Team() {
       role: "Sales & Marketing Officer",
       image: mohamedS,
       bio: "Responsible for overseeing our sales and marketing team, ensuring our systems are secure and efficient.",
-      social: { linkedin: "#", twitter: "#", email: "mohamed.sesay@korlie.com" }
+      social: { linkedin: "#", email: "mohamed.sesay@korlie.com" }
     },
     {
       name: "Osman Kabba",
       role: "Associate Manager",
       image: osman,
       bio: "Responsible for overseeing our associate team, ensuring our systems are secure and efficient.",
-      social: { linkedin: "#", twitter: "#", email: "osman@korlie.com" }
+      social: { linkedin: "#", email: "osman@korlie.com" }
     }
 
 
@@ -112,7 +120,8 @@ export default function Team() {
                   <MotionImage
                     src={member.image}
                     alt={member.name}
-                    className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
+                    className={`w-full h-full object-cover transition-transform duration-700 group-hover:scale-110 ${member.name === "Annabellita Toby" ? "scale-90" : ""
+                      }`}
                   />
 
                   {/* Social Overlay */}
@@ -120,11 +129,6 @@ export default function Team() {
                     {member.social.linkedin && (
                       <a href={member.social.linkedin} className="w-10 h-10 rounded-full bg-white/20 backdrop-blur-md flex items-center justify-center text-white hover:bg-white hover:text-primary transition-all">
                         <Linkedin size={18} />
-                      </a>
-                    )}
-                    {member.social.twitter && (
-                      <a href={member.social.twitter} className="w-10 h-10 rounded-full bg-white/20 backdrop-blur-md flex items-center justify-center text-white hover:bg-white hover:text-primary transition-all">
-                        <Twitter size={18} />
                       </a>
                     )}
                     {member.social.email && (
@@ -135,14 +139,13 @@ export default function Team() {
                   </div>
                 </div>
 
-                <div className="p-8 relative">
+                <div className="p-10 relative">
                   <div className="absolute -top-8 right-8 w-16 h-16 bg-primary rounded-2xl flex items-center justify-center text-white shadow-lg shadow-blue-500/30 group-hover:rotate-12 transition-transform duration-500 z-20">
                     <ArrowUpRight size={28} />
                   </div>
 
-                  <h3 className="text-2xl font-bold text-gray-900 mb-1">{member.name}</h3>
-                  <p className="text-primary font-medium mb-4 uppercase tracking-wide text-sm">{member.role}</p>
-                  <p className="text-gray-600 leading-relaxed">{member.bio}</p>
+                  <h3 className="text-2xl font-bold text-gray-900 mb-3">{member.name}</h3>
+                  <p className="text-primary font-semibold uppercase tracking-wide text-sm">{member.role}</p>
                 </div>
               </motion.div>
             ))}

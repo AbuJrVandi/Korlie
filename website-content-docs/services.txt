@@ -1,0 +1,86 @@
+# Services Page
+
+## Hero Section
+
+**Heading:** Our Services
+
+**Description:**
+We offer a comprehensive range of technology solutions designed to help your business thrive in the digital age.
+
+---
+
+## Services Grid
+
+### Software Development
+
+**Description:**
+We build robust, scalable, and secure software solutions tailored to your business needs.
+
+**Features:**
+- Custom Web Applications
+- Mobile App Development
+- API Integration
+- Legacy System Modernization
+
+---
+
+### Payment Services
+
+**Description:**
+Secure and efficient payment processing solutions to streamline your financial transactions.
+
+**Features:**
+- TenkiPay Integration
+- Digital Wallets
+- Payment Gateway Setup
+- Financial Reporting
+
+---
+
+### IT Consulting
+
+**Description:**
+Strategic technology guidance to help your organization optimize operations and achieve growth.
+
+**Features:**
+- Digital Transformation
+- IT Strategy Planning
+- Process Automation
+- Technology Audit
+
+---
+
+### Cyber Security
+
+**Description:**
+Protect your digital assets with our comprehensive security solutions and assessments.
+
+**Features:**
+- Vulnerability Assessments
+- Security Audits
+- Data Protection
+- Compliance Consulting
+
+---
+
+### IT Management
+
+**Description:**
+End-to-end management of your IT infrastructure to ensure maximum uptime and performance.
+
+**Features:**
+- Network Administration
+- Cloud Services
+- Server Management
+- Help Desk Support
+
+---
+
+## Call to Action
+
+**Heading:** Need a Custom Solution?
+
+**Description:**
+We understand that every business is unique. Contact us to discuss your specific requirements and how we can help.
+
+**Button:** Talk to an Expert

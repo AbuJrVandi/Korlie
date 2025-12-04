@@ -1,0 +1,84 @@
+# Home Page
+
+## Hero Section
+
+**Badge:** Innovating for a Better Future
+
+**Heading:** Building a Future Where Everyone Is **Included**
+
+**Paragraph:**
+We develop digital systems that empower individuals, businesses, and governments. Our solutions ensure that every citizen — regardless of background or location — can fully participate in the digital economy.
+
+**Buttons:**
+- Explore Services
+- Contact Us
+
+---
+
+## Services Preview
+
+### Section Heading
+Our Core Services
+
+**Description:**
+Comprehensive technology solutions tailored to your business needs.
+
+### Service Cards
+
+#### Software Development
+Custom web and mobile applications built with cutting-edge technologies to solve complex business challenges.
+
+**Learn more →**
+
+#### Payment Services
+Secure and efficient payment processing solutions including our flagship platform, TenkiPay.
+
+**Learn more →**
+
+#### IT Consulting
+Strategic technology guidance to help your organization optimize operations and achieve digital transformation.
+
+**Learn more →**
+
+---
+
+## Statistics / Impact
+
+- **4+** Years Experience
+- **20+** Enterprise Clients
+
+---
+
+## Why Partner with Korlie?
+
+### Heading
+Why Partner with **Korlie**?
+
+**Paragraph:**
+We combine local expertise with global standards to deliver world-class technology solutions. Our commitment to excellence and innovation sets us apart.
+
+### Benefits
+
+#### Expert Team
+Highly skilled professionals passionate about technology.
+
+#### Client-Centric
+We prioritize your unique business needs and goals.
+
+#### Innovation First
+Leveraging the latest tech to solve real-world problems.
+
+#### Reliable Support
+Dedicated support to ensure your systems run smoothly.
+
+---
+
+## Call to Action
+
+### Heading
+Ready to Transform Your Business?
+
+**Paragraph:**
+Let's build something amazing together. Contact us today for a free consultation.
+
+**Button:** Get in Touch

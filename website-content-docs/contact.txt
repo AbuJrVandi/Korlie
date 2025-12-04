@@ -1,0 +1,50 @@
+# Contact Page
+
+## Hero Section
+
+**Heading:** Contact Us
+
+**Description:**
+If you have a project, idea, or partnership opportunity, we're here to listen and bring it to life. Let's talk and explore how we can deliver meaningful solutions for you.
+
+---
+
+## Get in Touch
+
+**Heading:** Get in Touch
+
+**Description:**
+We'd love to hear from you. Whether you have a question about features, trials, pricing, or anything else, our team is ready to answer all your questions.
+
+### Contact Information
+
+#### Email Us
+info@korlie.com
+
+---
+
+## Office Information
+
+### Visit Our Office
+59 Old Railway Line Wilberforce
+Freetown, Sierra Leone
+
+_Click to view on Google Maps →_
+
+### Business Hours
+Mon - Fri: 9:00 AM - 5:00 PM
+Sat: 10:00 AM - 2:00 PM
+
+### Connect with us
+
+**Social Media:**
+- LinkedIn
+- Twitter
+- Facebook
+- Instagram
+
+---
+
+## Map Section
+
+Interactive Google Maps showing office location with option to "Open in Google Maps"

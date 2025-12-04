@@ -1,0 +1,136 @@
+# Legal Page
+
+## Hero Section
+
+**Heading:** Legal Information
+
+**Description:**
+Transparency and compliance are at the core of our operations.
+
+---
+
+## Tabs
+- Privacy Policy
+- Terms of Service
+- Cookie Policy
+
+---
+
+## Privacy Policy
+
+**Status:** Active
+**Last Updated:** November 2025
+
+### 1. Introduction
+This Privacy Policy explains how Korlie Limited ("we", "us", "our") collects, uses, shares, and protects your personal information when you use our website www.korlie.com ("the Website") and related services. By accessing or using our Website, you agree to this Privacy Policy.
+
+### 2. Information We Collect
+We may collect information that you voluntarily provide, such as your name, email address, contact details, and messages submitted through forms. We may also collect technical information including IP address, browser type, device identifiers, and browsing behavior through cookies and analytics tools.
+
+### 3. Use of Information
+We use your information to operate and improve the Website, respond to inquiries, provide services, ensure security, comply with legal requirements, and enhance user experience.
+
+### 4. Cookies
+Our Website uses cookies to improve functionality and analyze website traffic. You may control cookies through your browser settings, but disabling them may affect performance.
+
+### 5. Data Sharing
+We do not sell or rent your data. We may share your information with trusted service providers who assist in operating the Website or where required by law.
+
+### 6. Data Security
+We implement reasonable technical and organizational measures to protect your data from unauthorized access, misuse, or loss. However, no online platform is 100% secure.
+
+### 7. Third-Party Links
+The Website may contain links to third-party websites. We are not responsible for their privacy practices and encourage you to review their privacy policies.
+
+### 8. Your Rights
+You may request access, correction, or deletion of your personal information where permitted by law.
+
+### 9. Changes to This Policy
+We may update this Privacy Policy periodically. Continued use of the Website means acceptance of the updated policy.
+
+### 10. Contact Us
+If you have questions about this Privacy Policy, contact us at info@korlie.com
+
+---
+
+## Terms of Service
+
+**Status:** Active
+**Last Updated:** November 2025
+
+### 1. Introduction
+In these Terms of Use, "you", "your", or similar expressions refer to any user of this Website. "We", "us", or "our" refers to Korlie Limited. This Website, www.korlie.com, is operated by Korlie Limited, registered in Sierra Leone under company number SL080420KORLI07705 with registered office at 5 Brima's Drive, Kebbie Town, Bo. TIN: 1000293572.
+
+By using this Website, you agree to these Terms of Use. If you do not agree, please stop using the Website immediately.
+
+### 2. Other Applicable Terms
+These Terms of Use should be read together with our Privacy Policy and Cookie Policy.
+
+### 3. Changes to These Terms
+We may update these terms at any time. Continued use of the Website means you accept the updated terms.
+
+### 4. Changes to the Website
+We may update or modify the Website at any time. We do not guarantee that the Website will always be available.
+
+### 5. Intellectual Property Rights
+All content on this Website is protected by copyright and intellectual property rights owned by us or our partners. You may download or print material for personal use only. You must not use the content for commercial purposes without permission.
+
+### 6. External Links
+The Website may contain links to external websites. We are not responsible for their content, accuracy, or privacy practices.
+
+### 7. Viruses and Misuse
+We do not guarantee the Website is free from viruses. You must not misuse the Website by introducing harmful code or attempting unauthorized access. Such actions may be a criminal offense under The Cybercrime Act, 2020.
+
+### 8. Limitation of Liability
+To the fullest extent permitted by law, we exclude liability arising from your use of the Website except in cases involving death or personal injury caused by negligence.
+
+### 9. Governing Law
+These Terms are governed by the laws of Sierra Leone. Any disputes fall under the non-exclusive jurisdiction of Sierra Leone courts.
+
+### 10. Contact Us
+If you have questions about these Terms, contact us at info@korlie.com
+
+---
+
+## Cookie Policy
+
+**Status:** Active
+**Last Updated:** November 2025
+
+### 1. Introduction
+This Cookie Policy explains how Korlie Limited ("we", "us", or "our") uses cookies and similar tracking technologies when you visit our Website www.korlie.com (the "Website"). By continuing to browse the Website, you agree to our use of cookies as outlined in this policy.
+
+### 2. What Are Cookies?
+Cookies are small text files placed on your device when you access a website. They enable the Website to recognize your device and store certain information about your preferences or actions. Cookies help us improve your browsing experience and deliver a more personalized service.
+
+### 3. Types of Cookies We Use
+We use the following categories of cookies:
+
+- **Strictly Necessary Cookies:** These are required for basic website functionality and security. They cannot be turned off.
+- **Performance Cookies:** These help us analyze how visitors use the Website so we can improve performance.
+- **Functional Cookies:** These allow the Website to remember your preferences such as language or region.
+- **Targeting/Advertising Cookies:** These cookies track browsing habits to deliver relevant content or ads.
+
+### 4. Third-Party Cookies
+Some cookies are placed by third-party services we use, including analytics providers such as Google Analytics. These third parties may collect data about your online activities over time and across different websites. We do not control how third parties use their cookies and encourage you to review their privacy policies.
+
+### 5. Why We Use Cookies
+We use cookies for the following purposes:
+
+- To ensure the Website functions properly
+- To improve your browsing experience
+- To analyze Website usage and performance
+- To remember your preferences and settings
+- To show relevant marketing and advertising
+
+### 6. Managing Your Cookie Preferences
+You can manage or disable cookies at any time through your browser settings. Please note that disabling certain cookies may affect the functionality or features of the Website. For more details, consult your browser's help section.
+
+### 7. Data Collected Through Cookies
+Cookies may collect information such as your IP address, browser type, device information, pages viewed, and time spent on the Website. This information helps us optimize our performance and user experience.
+
+### 8. Updates to This Cookie Policy
+We may update this Cookie Policy from time to time. Any changes will be posted on this page with an updated "Last Updated" date. Your continued use of the Website indicates your acceptance of the updated policy.
+
+### 9. Contact Us
+If you have any questions or concerns about this Cookie Policy, please contact us at info@korlie.com

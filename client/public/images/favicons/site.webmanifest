@@ -1,0 +1,21 @@
+{
+    "name": "Korlie Limited",
+    "short_name": "Korlie",
+    "description": "Technology for a Better Life",
+    "icons": [
+        {
+            "src": "/images/favicons/Korlie_Lion_Clear.png",
+            "sizes": "192x192",
+            "type": "image/png"
+        },
+        {
+            "src": "/images/favicons/Korlie_Lion.png",
+            "sizes": "512x512",
+            "type": "image/png"
+        }
+    ],
+    "theme_color": "#0066FF",
+    "background_color": "#ffffff",
+    "display": "standalone",
+    "start_url": "/"
+}

@@ -1,0 +1,197 @@
+# Solutions Page
+
+## Hero Section
+
+**Badge:** Our Technology Solutions
+
+**Heading:** Innovative Solutions for a **Digital Future**
+
+**Description:**
+From revolutionary payment platforms to enterprise software, we build solutions that transform businesses and enhance lives across Africa and beyond.
+
+**Buttons:**
+- Explore Solutions
+- Get Started
+
+### Statistics
+- **6+** Major Solutions
+- **100K+** Users Served
+- **20+** Enterprise Clients
+- **99.9%** Uptime
+
+---
+
+## Solutions Portfolio
+
+**Section Heading:** Our Solutions Portfolio
+
+**Description:** Comprehensive technology solutions designed to solve real-world problems and drive business growth.
+
+---
+
+### TenkiPay - Digital Payment Platform
+
+**Category:** FinTech
+**Tagline:** Revolutionizing Digital Payments in West Africa
+
+**Description:**
+Our flagship payment solution enabling seamless, secure transactions across mobile money, bank transfers, and digital wallets.
+
+**Key Features:**
+- Multi-channel payment processing
+- Real-time transaction monitoring
+- Advanced fraud detection
+- Mobile money integration
+- Merchant dashboard & analytics
+- API for third-party integration
+
+**Impact Metrics:**
+- **100K+** Active Users
+- **SLL 50M+** Transactions Monthly
+- **99.9%** Uptime
+- **2s** Avg Transaction Time
+
+**Technologies:** React Native, Node.js, PostgreSQL, Redis, AWS
+
+---
+
+### Plus232 - Community Platform
+
+**Category:** Mobile Services
+**Tagline:** Connecting Communities Across Sierra Leone
+
+**Description:**
+A comprehensive mobile platform connecting businesses, services, and communities with advanced mapping and directory features.
+
+**Key Features:**
+- Interactive mapping system
+- Business directory & listings
+- Location-based services
+- Community marketplace
+- Real-time notifications
+- Multi-language support
+
+**Impact Metrics:**
+- **50K+** Registered Users
+- **5,000+** Business Listings
+- **95%** User Satisfaction
+- **10K+** Daily Searches
+
+**Technologies:** Flutter, Google Maps API, Firebase, Node.js
+
+---
+
+### Custom Enterprise Solutions
+
+**Category:** Enterprise Software
+**Tagline:** Tailored Software for Business Growth
+
+**Description:**
+Bespoke enterprise software solutions including ERP, CRM, inventory management, and workflow automation systems.
+
+**Key Features:**
+- Custom ERP systems
+- CRM & sales automation
+- Inventory management
+- HR & payroll systems
+- Business intelligence dashboards
+- Process automation
+
+**Impact Metrics:**
+- **20+** Enterprise Clients
+- **40%** Avg Cost Reduction
+- **3x** Productivity Increase
+- **24/7** Support Available
+
+**Technologies:** React, TypeScript, Python, PostgreSQL, Docker
+
+---
+
+### Cloud Infrastructure Management
+
+**Category:** Cloud Services
+**Tagline:** Scalable, Secure Cloud Solutions
+
+**Description:**
+Complete cloud infrastructure setup, migration, and management services for businesses of all sizes.
+
+**Key Features:**
+- Cloud migration services
+- Infrastructure as Code
+- Auto-scaling configurations
+- Disaster recovery setup
+- Cost optimization
+- 24/7 monitoring
+
+**Impact Metrics:**
+- **99.99%** Infrastructure Uptime
+- **30%** Cost Savings
+- **50+** Managed Servers
+- **<1min** Recovery Time
+
+**Technologies:** AWS, Azure, Terraform, Kubernetes, Docker
+
+---
+
+### Cybersecurity Solutions
+
+**Category:** Security
+**Tagline:** Protecting Digital Assets
+
+**Description:**
+Comprehensive security solutions including vulnerability assessments, penetration testing, and compliance consulting.
+
+**Key Features:**
+- Security audits & assessments
+- Penetration testing
+- Compliance consulting
+- Incident response
+- Security awareness training
+- SIEM implementation
+
+**Impact Metrics:**
+- **100%** Threats Detected
+- **15+** Certified Experts
+- **500+** Vulnerabilities Fixed
+- **ISO** Compliant
+
+**Technologies:** Burp Suite, Metasploit, Wireshark, SIEM, IDS/IPS
+
+---
+
+### AI-Powered Business Solutions
+
+**Category:** AI & Analytics
+**Tagline:** Intelligence for Decision Making
+
+**Description:**
+Artificial intelligence and machine learning solutions for predictive analytics, automation, and intelligent decision-making.
+
+**Key Features:**
+- Predictive analytics
+- Natural language processing
+- Computer vision applications
+- Chatbots & virtual assistants
+- Recommendation engines
+- Data mining & analysis
+
+**Impact Metrics:**
+- **85%** Prediction Accuracy
+- **10TB+** Data Processed
+- **60%** Time Saved
+- **5+** AI Models Deployed
+
+**Technologies:** Python, TensorFlow, PyTorch, Scikit-learn, OpenAI
+
+---
+
+## Call to Action
+
+**Heading:** Ready to Transform Your Business?
+
+**Description:**
+Let's discuss which solution is right for you. Our team is ready to help you succeed.
+
+**Buttons:**
+- Get in Touch
+- View Services

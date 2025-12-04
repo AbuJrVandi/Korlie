@@ -1,0 +1,77 @@
+# About Page
+
+## Hero Section
+
+**Badge:** About Korlie
+
+**Heading:** We Believe that We Can Solve Real Life Challenges Using Technology With **Inclusive Approach**
+
+**Paragraph:**
+Korlie, a Technology company birthed in Sierra Leone in 2020. We work with our clients to solve their business challenges through innovative digital technologies. Korlie brings a wide range of digital solutions i.e., Data capturing, processing and analysis, visualisation, IoT, and Machine Learning. We involve our clients to understand their needs and design solutions that answer those challenges.
+
+---
+
+## Mission & Vision
+
+### Our Mission
+Use technology to solve real-life challenges for a better living experience, bringing opportunity closer to every citizen of the world.
+
+### Our Vision
+Enhance the lives and livelihoods of people in ways that bring opportunity to every citizen of the world.
+
+---
+
+## Core Values
+
+**Section Heading:** Our Core Values
+
+**Description:** The principles that guide our decisions and actions every day.
+
+### Values
+
+#### Innovation
+We constantly seek new and better ways to solve problems.
+
+#### Collaboration
+We believe in the power of working together to achieve great things.
+
+#### Excellence
+We strive for the highest quality in everything we do.
+
+#### Integrity
+We conduct our business with honesty and transparency.
+
+#### Impact
+We focus on creating positive change in our communities.
+
+#### Customer Focus
+We put our customers at the heart of our solutions.
+
+---
+
+## Our Journey
+
+**Section Heading:** Our Journey
+
+**Description:**
+From a small startup to a regional technology leader, here are the milestones that have defined our path.
+
+### Timeline
+
+#### 2020 - Founded
+Korlie Limited was established in Sierra Leone with a small team of passionate developers.
+
+#### 2021 - First Major Product
+Launched our first enterprise software solution for local businesses.
+
+#### 2022 - Expansion
+Grew our team to 20+ members and moved to a larger office space.
+
+#### 2023 - TenkiPay Launch
+Introduced TenkiPay, revolutionizing digital payments in the region.
+
+#### 2024 - Regional Growth
+Expanded operations to neighboring countries and established key partnerships.
+
+#### Present - Continuing Innovation
+Working on cutting-edge AI and mapping solutions for the future.

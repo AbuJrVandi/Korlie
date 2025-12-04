@@ -1,0 +1,59 @@
+# Team Page
+
+## Hero Section
+
+**Heading:** Meet Our Team
+
+**Description:**
+The passionate individuals behind Korlie's success. We are a diverse group of thinkers, makers, and problem solvers.
+
+---
+
+## Team Members
+
+### Cynthia Tsumake
+**Role:** Managing Director
+**Bio:** Responsible for leading the business, guiding technology direction, managing teams, ensuring financial health, and driving innovation.
+**Email:** cynthia@korlie.com
+
+---
+
+### Dugba Kenneh
+**Role:** Chief Technology Officer
+**Bio:** Responsible for overseeing our technology team, ensuring our systems are secure and efficient.
+**Email:** dugba@korlie.com
+
+---
+
+### Mohamed Dumbuya
+**Role:** Chief Financial Officer
+**Bio:** Responsible for overseeing our financial operations, ensuring our business is profitable, and managing our financial resources.
+**Email:** mohamed.dumbuya@korlie.com
+
+---
+
+### Annabellita Toby
+**Role:** Human Resource Management
+**Bio:** Responsible for overseeing human resources, talent acquisition, and employee development.
+**Email:** annabellita@korlie.com
+
+---
+
+### M'mah Zombo
+**Role:** Lead Software Engineer
+**Bio:** Responsible for overseeing our software development team, ensuring our systems are secure and efficient.
+**Email:** mmah@korlie.com
+
+---
+
+### Mohamed Sesay
+**Role:** Sales & Marketing Officer
+**Bio:** Responsible for overseeing our sales and marketing team, ensuring our systems are secure and efficient.
+**Email:** mohamed.sesay@korlie.com
+
+---
+
+### Osman Kabba
+**Role:** Associate Manager
+**Bio:** Responsible for overseeing our associate team, ensuring our systems are secure and efficient.
+**Email:** osman@korlie.com

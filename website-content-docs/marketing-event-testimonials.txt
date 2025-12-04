@@ -1,0 +1,116 @@
+# Marketing Event Testimonials Page
+
+## Hero Section
+
+**Heading:** Client Success Stories
+
+**Description:**
+Hear from the industry leaders who trust Korlie Limited to deliver exceptional marketing and event experiences across Sierra Leone.
+
+---
+
+## Featured Testimonial
+
+**Author:** Cynthia Tsumake
+**Role:** Managing Director
+**Company:** Korlie Limited
+**Category:** Leadership / Executive Team
+**Badge:** Featured
+
+**Testimonial:**
+"Responsible for leading the business, guiding technology direction, managing teams, ensuring financial health, and driving innovation."
+
+**Rating:** ⭐⭐⭐⭐⭐
+
+---
+
+## Client Testimonials
+
+### MR. MOHAMED MUBASHIR MASSAQUOI
+**Role:** Director General
+**Company:** National Civil Registration Authority
+**Category:** Civil Registry / National Registration
+
+**Testimonial:**
+"Partnering with Korlie has significantly enhanced the efficiency and quality of our national operations. Their technological expertise and innovative solutions brought clarity, structure, and precision to our workflows. The level of professionalism demonstrated by their team—from planning through delivery—was exceptional. Korlie's solutions have truly strengthened our institution's capacity and impact."
+
+**Rating:** ⭐⭐⭐⭐
+
+---
+
+### Amara Brewah
+**Role:** Director General
+**Company:** National Communications Authority
+**Category:** Regulatory Authorities
+
+**Testimonial:**
+"Korlie delivered a marketing and communication strategy that exceeded all expectations. Their deep understanding of the local landscape, paired with global best practices, enabled the successful launch of our key initiatives. The campaign generated outstanding engagement and visibility. Korlie's strategic execution makes them a trusted partner for high-impact national projects."
+
+**Rating:** ⭐⭐⭐
+
+---
+
+### MR. William Fayia Sellu
+**Role:** Inspector-General of Police
+**Company:** Sierra Leone Police
+**Category:** Security & Law Enforcement
+
+**Testimonial:**
+"Korlie played a pivotal role in strengthening the visibility and public image of the Sierra Leone Police within the national tech and security ecosystem. Their structured approach, attention to detail, and mastery of event execution made every engagement impactful. Korlie's strategic insights and creative excellence continue to support our progress and operational modernization."
+
+**Rating:** ⭐⭐⭐⭐⭐
+
+---
+
+### Mr. Mohamed Onanah Jalloh
+**Role:** Executive Director
+**Company:** National Youth Service (NYS)
+**Category:** Youth Development & Empowerment
+
+**Testimonial:**
+"Korlie Limited has been an exceptional technology partner for the National Youth Service. Their WanGov platform has transformed our service enrollment process by enabling applicants to register online quickly and accurately. This digital shift has made our operations more efficient, reduced administrative delays, and improved our ability to serve young people across the country. Korlie's professionalism, innovation, and commitment to delivering reliable solutions have played a significant role in strengthening the NYS program."
+
+**Rating:** ⭐⭐⭐⭐⭐
+
+---
+
+### Mr. Paul Joseph Amara
+**Role:** Chief Executive Officer (CEO)
+**Company:** Students' Loan Scheme
+**Category:** Education Financing / Student Financial Aid
+
+**Testimonial:**
+"Korlie Limited has transformed the way we deliver student financial assistance in Sierra Leone. Through their Wangov education and teaching services platform, students across the country can now apply for financial aid from anywhere—securely, reliably, and without barriers. The system has significantly improved accessibility, transparency, and processing speed for our national student loan scheme. Korlie's technology and implementation expertise helped us modernize our operations and reach thousands of students more efficiently than ever before."
+
+**Rating:** ⭐⭐⭐⭐⭐
+
+---
+
+### Mr. Kabineh M. Kallon
+**Role:** Chairman, NRA Board of Directors
+**Company:** National Revenue Authority
+**Category:** Taxation & Revenue Administration
+
+**Testimonial:**
+"Korlie's solutions have been transformational for us. Their strategic approach, deep technical expertise, and commitment to excellence delivered results beyond expectations. The platforms they developed for us have improved efficiency, strengthened our operations, and demonstrated what modern technology can achieve when done right. Korlie continues to stand out as a trusted partner for innovation and national development."
+
+**Rating:** ⭐⭐⭐⭐⭐
+
+---
+
+## Statistics
+
+- **500+** Events Delivered
+- **98%** Client Satisfaction
+- **50+** Enterprise Clients
+
+---
+
+## Call to Action
+
+**Heading:** Join Our Success Stories
+
+**Description:**
+Experience the same level of excellence that our clients rave about. Let's create something extraordinary together.
+
+**Button:** Start Your Project

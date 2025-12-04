@@ -1,0 +1,83 @@
+# Careers Page
+
+## Hero Section
+
+**Heading:** Join Our Team
+
+**Description:**
+At Korlie, we're not just building software — we're building the future. If you're passionate about innovation, impact, and creating solutions that change lives, we want you on our team.
+
+---
+
+## Why Work at Korlie?
+
+**Section Heading:** Why Work at Korlie?
+
+**Benefits:**
+- Continuous Learning & Development
+- Inclusive & Collaborative Culture
+- Competitive Compensation & Benefits
+- Impactful Work That Matters
+- Flexible Work Arrangements
+
+---
+
+## Open Positions
+
+**Section Heading:** Open Positions
+
+**Description:** Find your next role at Korlie.
+
+### Job Listings
+
+#### Senior Frontend Developer
+**Department:** Engineering
+**Location:** Freetown / Remote
+**Type:** Full-time
+
+**Description:**
+We are looking for an experienced Frontend Developer to lead our UI/UX engineering efforts. You will work with React, TypeScript, and Tailwind CSS to build beautiful, responsive interfaces.
+
+**Requirements:**
+- 5+ years of experience with React
+- Strong understanding of modern CSS/Tailwind
+- Experience with state management libraries
+- Eye for design and detail
+
+**Button:** Apply for this Role
+
+---
+
+#### Backend Engineer (Node.js)
+**Department:** Engineering
+**Location:** Freetown
+**Type:** Full-time
+
+**Description:**
+Join our backend team to build scalable APIs and microservices. You'll work with Node.js, PostgreSQL, and Cloud infrastructure.
+
+**Requirements:**
+- 3+ years of experience with Node.js
+- Experience with SQL databases
+- Knowledge of API design principles
+- Familiarity with cloud services (AWS/Azure)
+
+**Button:** Apply for this Role
+
+---
+
+#### Product Manager
+**Department:** Product
+**Location:** Freetown
+**Type:** Full-time
+
+**Description:**
+Drive the product vision and strategy for our fintech solutions. You'll work closely with engineering, design, and stakeholders.
+
+**Requirements:**
+- 3+ years of product management experience
+- Experience in Fintech is a plus
+- Strong analytical and communication skills
+- Agile methodology experience
+
+**Button:** Apply for this Role
