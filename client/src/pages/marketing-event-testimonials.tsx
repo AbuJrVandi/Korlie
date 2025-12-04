@@ -132,7 +132,7 @@ export default function MarketingEventTestimonials() {
                     <img
                         src="https://images.unsplash.com/photo-1556761175-5973dc0f32e7?w=1920&auto=format&fit=crop"
                         alt="Testimonials Background"
-                        className="w-full h-full object-cover"
+                        className="w-full h-full min-h-[400px] object-contain sm:object-cover"
                     />
                     <div className="absolute inset-0 bg-gradient-to-r from-indigo-900/95 via-blue-900/90 to-indigo-900/95" />
                 </div>

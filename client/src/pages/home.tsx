@@ -16,7 +16,7 @@ export default function Home() {
           <MotionImage
             src={heroBg}
             alt="Technology Background"
-            className="w-full h-full object-cover opacity-40"
+            className="w-full min-h-[400px] md:h-full object-contain sm:object-cover opacity-40"
             enableParallax={true}
             enableScale={true}
           />
@@ -211,7 +211,7 @@ export default function Home() {
                 <MotionImage
                   src={setImg}
                   alt="Team Collaboration"
-                  className="w-full object-cover h-[300px] sm:h-[400px] md:h-[500px] lg:h-[600px]"
+                  className="w-full object-contain sm:object-cover h-[300px] sm:h-[400px] md:h-[500px] lg:h-[600px]"
                 />
               </motion.div>
               <div className="absolute -top-20 -right-20 w-80 h-80 bg-primary/10 rounded-full blur-3xl animate-pulse"></div>

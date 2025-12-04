@@ -14,7 +14,7 @@ export default function Contact() {
           <MotionImage
             src={heroBg}
             alt="Contact Background"
-            className="w-full h-full object-cover opacity-30"
+            className="w-full min-h-[400px] md:h-full object-contain sm:object-cover opacity-30"
             enableParallax={true}
           />
           <div className="absolute inset-0 bg-gradient-to-b from-transparent to-gray-900/90"></div>

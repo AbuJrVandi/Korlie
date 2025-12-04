@@ -76,7 +76,7 @@ export default function Team() {
           <MotionImage
             src={heroBg}
             alt="Team Background"
-            className="w-full h-full object-cover opacity-30"
+            className="w-full min-h-[400px] md:h-full object-contain sm:object-cover opacity-30"
             enableParallax={true}
           />
           <div className="absolute inset-0 bg-gradient-to-b from-transparent to-gray-900/95"></div>

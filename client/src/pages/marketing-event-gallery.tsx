@@ -115,7 +115,7 @@ export default function MarketingEventGallery() {
                     <img
                         src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=1920&auto=format&fit=crop"
                         alt="Event Background"
-                        className="w-full h-full object-cover"
+                        className="w-full h-full min-h-[400px] object-contain sm:object-cover"
                     />
                     <div className="absolute inset-0 bg-gradient-to-r from-blue-900/95 via-blue-800/90 to-indigo-900/95" />
                 </div>

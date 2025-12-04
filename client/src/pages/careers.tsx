@@ -47,7 +47,7 @@ export default function Careers() {
           <MotionImage
             src={heroBg}
             alt="Careers Background"
-            className="w-full h-full object-cover opacity-30"
+            className="w-full min-h-[400px] md:h-full object-contain sm:object-cover opacity-30"
             enableParallax={true}
           />
           <div className="absolute inset-0 bg-gradient-to-b from-transparent to-gray-900/80"></div>
@@ -115,7 +115,7 @@ export default function Careers() {
                 <MotionImage
                   src={setImg}
                   alt="Office Culture"
-                  className="w-full h-[500px] object-cover"
+                  className="w-full h-[300px] sm:h-[400px] md:h-[500px] object-contain sm:object-cover"
                   enableParallax={true}
                 />
               </motion.div>

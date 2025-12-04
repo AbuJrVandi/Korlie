@@ -14,7 +14,7 @@ export default function About() {
           <MotionImage
             src={heroBg}
             alt="Office Background"
-            className="w-full h-full object-cover opacity-40"
+            className="w-full min-h-[400px] md:h-full object-contain sm:object-cover opacity-40"
             enableParallax={true}
           />
           <div className="absolute inset-0 bg-gradient-to-r from-gray-900 via-gray-900/90 to-gray-900/50"></div>
